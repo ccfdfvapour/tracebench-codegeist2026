@@ -1,0 +1,21 @@
+{
+  "name": "tracebench-forge",
+  "version": "0.1.0",
+  "private": true,
+  "description": "TraceBench Jira evidence review and read-only Rovo agent",
+  "license": "MIT",
+  "scripts": {
+    "sync": "node ../codegeist-tracebench/tooling/forge/sync-registered.mjs"
+  },
+  "dependencies": {
+    "@forge/api": "8.5.1",
+    "@forge/bridge": "7.4.0",
+    "@forge/kvs": "2.1.3",
+    "@forge/react": "12.6.0",
+    "@forge/resolver": "2.0.2",
+    "react": "18.3.1"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3"
+  }
+}

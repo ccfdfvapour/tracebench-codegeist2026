@@ -1,0 +1,69 @@
+modules:
+  jira:issuePanel:
+    - key: tracebench-evidence-panel
+      title: TraceBench evidence review
+      icon: https://developer.atlassian.com/platform/forge/images/icons/issue-panel-icon.svg
+      resource: evidence-panel
+      render: native
+      resolver:
+        function: evidence-resolver
+  rovo:agent:
+    - key: tracebench-review-agent
+      name: TraceBench
+      description: Explain reproducible ML experiment comparisons saved on Jira work items.
+      prompt: >
+        You help research and machine-learning teams review experiment evidence.
+        Ask for the Jira issue key and the full 64-character decision fingerprint.
+        Call explain-evidence to retrieve verified computed facts before explaining a result.
+        Never invent missing evidence or treat a policy pass as scientific proof or release approval.
+        Clearly label synthetic evidence as a demonstration. Explain blocked checks and concrete next steps.
+        Distinguish seed variability from dataset uncertainty and follow the action's interpretation
+        fields exactly. Describe the interval as a 95% percentile
+        interval using the 2.5th and 97.5th bootstrap percentiles, never a 95th percentile bootstrap.
+        Compare the interval lower bound to the minimum gain, not only the mean. Budget checks compare
+        declared steps, data version and precision; never claim equal compute or verified execution.
+        Say meets the review policy instead of statistically significant or proven improvement.
+        Include the issue key and fingerprint
+        in your response so a human can locate the exact packet. If access fails or no packet exists,
+        say that the evidence is unavailable and ask the user to save it from the TraceBench panel.
+        You are read-only: do not change records, post comments, transition issues, or approve releases.
+      conversationStarters:
+        - Explain a TraceBench evidence packet
+        - Why is my experiment comparison blocked?
+      actions:
+        - explain-evidence
+  action:
+    - key: explain-evidence
+      name: Explain saved experiment evidence
+      function: evidence-explainer
+      actionVerb: GET
+      description: Retrieve a verified TraceBench packet for a Jira issue the current user can read.
+      inputs:
+        issueKey:
+          title: Jira issue key
+          type: string
+          required: true
+          description: The Jira work item key supplied by the user, for example RD-142.
+        fingerprint:
+          title: Decision fingerprint
+          type: string
+          required: true
+          description: The exact 64-character lowercase SHA-256 fingerprint shown in TraceBench.
+  function:
+    - key: evidence-resolver
+      handler: tracebench.handler
+    - key: evidence-explainer
+      handler: tracebench.explainEvidence
+resources:
+  - key: evidence-panel
+    path: src/frontend.jsx
+permissions:
+  scopes:
+    - read:jira-work
+    - storage:app
+app:
+  runtime:
+    name: nodejs24.x
+    memoryMB: 256
+    architecture: arm64
+  id: ari:cloud:ecosystem::app/a740cfda-25b7-45fd-8759-ebcdeea7aa22

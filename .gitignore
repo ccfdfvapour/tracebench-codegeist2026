@@ -1,0 +1,11 @@
+node_modules/
+.tools/
+.npm-cache/
+.forge/
+.env*
+*.log
+__pycache__/
+**/dist/
+**/ui-dist/
+tracebench-forge/src/generated/
+tracebench-forge/src/tracebench.js

@@ -1,11 +1,65 @@
 # TraceBench
 
-Evidence review for research and machine-learning teams, inside Jira.
+**Review the evidence behind an experiment claim, inside Jira.**
 
-TraceBench is a native Atlassian Forge UI Kit app with a read-only Rovo agent. It checks whether declared baseline and candidate experiments are comparable, computes paired-seed uncertainty, and preserves review packets in Forge storage.
+TraceBench is an Atlassian Forge app for research and machine-learning teams. A native UI Kit panel checks experimental comparability, computes paired-seed uncertainty, and saves an inspectable evidence packet. A read-only Rovo agent explains the retrieved, recomputed findings.
 
-The application is deployed and its Jira save/read and Rovo workflow have been tested. Source, reproducible public-data artifacts, judge instructions, and the privacy notice are being added to this repository. The project is not yet submitted to Codegeist 2026, and no prize or measured business impact is claimed.
+## Try the workflow
 
-Support for non-sensitive questions: [Issues](https://github.com/ccfdfvapour/tracebench-codegeist2026/issues). Do not post private experiment records, credentials, or personal information in public issues.
+1. Open a Jira test work item and choose **TraceBench evidence review** from its app actions.
+2. **Hidden sample drift** shows a tempting raw score that cannot support a comparison because sample identity/order differs. These records are labeled synthetic.
+3. **Matched rerun** shows comparable synthetic evidence. **Reproducible Iris run** uses a real public-data integration fixture.
+4. Save a packet, load it by its full fingerprint, and inspect the integrity receipt. Repeated saves preserve existing evidence.
+5. In Rovo, select **TraceBench** and use the issue-key/fingerprint prompt displayed in the panel.
 
-AI-assisted development: Codex. Original project code is MIT licensed; dependency and dataset licenses remain separate.
+Development2.3.0 and production2.0.0 are deployed. Production Jira Save/Load and environment isolation have been observed on the dedicated test site. Development acceptance also covers scenario switching, custom import, duplicate-save preservation and real Rovo explanations of both blocked and Iris packets. See [cloud verification](tracebench-forge/CLOUD_VALIDATION.md) for precise scope. Separate-user and separate-site checks remain pending.
+
+**Judge installation link and public video are being prepared.** This is not yet a submitted Codegeist entry. No award, customer adoption, time savings or revenue is claimed.
+
+## Build and reproduce
+
+Use Node24 and npm. From the repository root:
+
+```sh
+cd codegeist-tracebench
+npm ci
+npm test
+npm run build
+npm --prefix integration/forge ci
+npm run check:forge
+cd ../tracebench-forge
+npm ci
+npm run sync
+```
+
+The generated backend and native engine are deliberately not committed. `npm run sync` builds them from the reviewed source. Application identity in the manifest belongs to this project. A different app owner must create their own app using the official Forge template flow and adapt the guarded sync target to that real identity before deployment.
+
+For the standalone preview, run `npm run dev` from `codegeist-tracebench` and open `http://127.0.0.1:18743`. It is a separate React interface, not the native Jira panel.
+
+```sh
+cd codegeist-tracebench
+python benchmarks/iris/verify.py
+```
+
+The replay verifies16saved model parameter sets and720predictions from a simple Iris feature ablation. It is a product integration experiment, not a new ML method or a claim of scientific novelty.
+
+## What the result means
+
+The engine checks declared dataset/split, ordered sample digest, evaluator/metric, checkpoint selection, training fields and paired seed coverage. A95% percentile interval uses5,000 deterministic resamples of paired seed differences. The interval lower bound must meet the policy's minimum gain. This quantifies seed variability, not population sampling uncertainty.
+
+Matching metadata does not establish artifact authenticity, equal compute, causal validity or independence. A policy pass is a human review aid, not release approval. Rovo explanations should be checked against the packet.
+
+## Resources
+
+- [Judge walkthrough](codegeist-tracebench/submission/JUDGE_GUIDE.md)
+- [Four-minute native demo script](codegeist-tracebench/submission/NATIVE_DEMO_SCRIPT.md)
+- [Privacy notice](PRIVACY.md)
+- [Support for non-sensitive questions](https://github.com/ccfdfvapour/tracebench-codegeist2026/issues)
+- [Security reporting](SECURITY.md)
+- [Iris source and attribution](codegeist-tracebench/benchmarks/iris/README.md)
+
+Only `read:jira-work` and `storage:app` are requested. The manifest declares no external egress. Evidence access uses the current user's Jira permissions. Author notes and model display names are excluded from the Rovo action output. There are no agent actions for comments, workflow transitions or release approval.
+
+## License and disclosure
+
+Original code: [MIT](LICENSE). Dataset and dependency licenses remain separate; notice inventories are included in each package's licenses directory. AI-assisted development used Codex. This independent project is not endorsed by Atlassian or UCI.

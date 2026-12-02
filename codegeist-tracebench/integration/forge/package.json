@@ -1,0 +1,17 @@
+{
+  "name": "tracebench-forge-adapters",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Forge SDK adapters; not a registered or deployable Forge app.",
+  "scripts": {
+    "check": "node ../../node_modules/typescript/bin/tsc -p tsconfig.json && node ../../node_modules/vitest/vitest.mjs run --config vitest.config.ts",
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "@forge/api": "8.5.1",
+    "@forge/kvs": "2.1.3",
+    "@forge/resolver": "2.0.2"
+  },
+  "engines": { "node": ">=22.18.0" }
+}

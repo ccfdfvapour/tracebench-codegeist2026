@@ -1,0 +1,18 @@
+# Four-minute native Jira / Rovo demo
+
+This script depicts the real native UI Kit workflow verified on development2.3.0. It replaces the earlier local-product storyboard for competition recording. Final video must show actual interactions; no platform or Rovo response is simulated.
+
+| Time | Actual screen action | English narration |
+| --- | --- | --- |
+| 0:00–0:20 | Open a clean Jira work item, TraceBench panel, hidden sample drift | A higher experiment score can conceal a different evaluation set. TraceBench helps research and machine-learning teams check the evidence before turning a result into a team decision, directly inside Jira. |
+| 0:20–0:50 | Show synthetic label, raw means, blocked Sample identity & order check | These are clearly labeled demonstration records. The candidate's headline score looks better, but the evaluation observations do not match. TraceBench withholds the comparative gain and tells us to re-evaluate on the exact baseline samples and order. |
+| 0:50–1:15 | Switch to Matched rerun; show gain and check table | With matching declared conditions and paired seed identifiers, the deterministic engine computes a gain and a seed-bootstrap interval. The interval describes variation across repeated seeds. It does not measure uncertainty from sampling a new dataset. |
+| 1:15–1:40 | Apply minAbsoluteGain0.05; show changed outcome/fingerprint; restore0.01 | Review policy is explicit. Raising the required effect changes the review outcome and the fingerprint. The lower bound of the interval must meet the threshold; a large mean alone is not enough. |
+| 1:40–2:10 | Reproducible Iris run, show expected statistics, Show input manifests | We also exercised this with real execution on public Iris data. The source package includes sixteen saved models, all720predictions, and an independent replay verifier. This small feature ablation validates the workflow; it is not a novel machine-learning result. The app itself checks supplied manifests. |
+| 2:10–2:50 | Save Iris, enter full fingerprint, Load and verify packet, Save again | The Forge backend checks the current user's Jira access and saves an immutable packet. Reading it recomputes the complete result and verifies integrity. Repeated saves preserve the existing evidence. There are no comments or workflow transitions. |
+| 2:50–3:35 | Select TraceBench in Rovo, use panel's exact issue key and fingerprint prompt | Rovo retrieves the exact saved record and explains computed checks. It receives explicit statistical and budget limits, not free-form author notes. Matching declared training fields does not prove equal compute. The agent is read-only and cannot approve a release. |
+| 3:35–4:00 | Return to packet Markdown and limits | TraceBench keeps the experimental conditions, policy and evidence together where a team reviews the work. It helps a human inspect a claim; it does not turn a policy pass into scientific proof. |
+
+Before recording, use an uncluttered test issue, reset policy to0.01, and start a fresh Rovo chat so earlier development errors are not confused with the final workflow. Preserve the synthetic/author-supplied labels. Show readable text and record actual results. No private work item or secret should appear. Use English narration or matching English subtitles. Verify the exported duration is under five minutes, and verify public YouTube access after upload.
+
+Rovo response latency should be retained or clearly shortened with an ordinary edit; do not replace generated content with a fabricated answer. If the response differs, narrate the actual observation and fix product issues before the final take.

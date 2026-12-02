@@ -1,0 +1,2321 @@
+{
+  "scope": "Installed frontend and backend production dependency notices, including unbundled packages; no legal compatibility certification",
+  "packages": [
+    {
+      "name": "@atlaskit/adf-schema",
+      "version": "56.7.3",
+      "license": "Apache-2.0",
+      "notices": [
+        "licenses/runtime/_atlaskit_adf-schema-56.7.3-LICENSE"
+      ],
+      "installedAt": "node_modules/@atlaskit/adf-schema",
+      "supplements": []
+    },
+    {
+      "name": "@atlaskit/adf-schema-generator",
+      "version": "4.0.4",
+      "license": "Apache-2.0",
+      "notices": [],
+      "installedAt": "node_modules/@atlaskit/adf-schema-generator",
+      "supplements": []
+    },
+    {
+      "name": "@atlaskit/atlassian-context",
+      "version": "1.2.0",
+      "license": "Apache-2.0",
+      "notices": [
+        "licenses/runtime/_atlaskit_atlassian-context-1.2.0-LICENSE.md"
+      ],
+      "installedAt": "node_modules/@atlaskit/tmp-editor-statsig/node_modules/@atlaskit/atlassian-context",
+      "supplements": []
+    },
+    {
+      "name": "@atlaskit/atlassian-context",
+      "version": "2.0.0",
+      "license": "Apache-2.0",
+      "notices": [
+        "licenses/runtime/_atlaskit_atlassian-context-2.0.0-LICENSE.md"
+      ],
+      "installedAt": "node_modules/@atlaskit/atlassian-context",
+      "supplements": []
+    },
+    {
+      "name": "@atlaskit/browser-apis",
+      "version": "1.2.0",
+      "license": "Apache-2.0",
+      "notices": [
+        "licenses/runtime/_atlaskit_browser-apis-1.2.0-LICENSE.md"
+      ],
+      "installedAt": "node_modules/@atlaskit/tmp-editor-statsig/node_modules/@atlaskit/react-ufo/node_modules/@atlaskit/browser-apis",
+      "supplements": []
+    },
+    {
+      "name": "@atlaskit/ds-lib",
+      "version": "2.7.0",
+      "license": "Apache-2.0",
+      "notices": [
+        "licenses/runtime/_atlaskit_ds-lib-2.7.0-LICENSE"
+      ],
+      "installedAt": "node_modules/@forge/bridge/node_modules/@atlaskit/ds-lib",
+      "supplements": []
+    },
+    {
+      "name": "@atlaskit/editor-prosemirror",
+      "version": "8.0.3",
+      "license": "Apache-2.0",
+      "notices": [
+        "licenses/runtime/_atlaskit_editor-prosemirror-8.0.3-LICENSE.md"
+      ],
+      "installedAt": "node_modules/@atlaskit/editor-prosemirror",
+      "supplements": []
+    },
+    {
+      "name": "@atlaskit/editor-prosemirror",
+      "version": "9.0.1",
+      "license": "Apache-2.0",
+      "notices": [
+        "licenses/runtime/_atlaskit_editor-prosemirror-9.0.1-LICENSE.md"
+      ],
+      "installedAt": "node_modules/@atlaskit/adf-schema-generator/node_modules/@atlaskit/editor-prosemirror",
+      "supplements": []
+    },
+    {
+      "name": "@atlaskit/feature-gate-js-client",
+      "version": "6.0.2",
+      "license": "Apache-2.0",
+      "notices": [
+        "licenses/runtime/_atlaskit_feature-gate-js-client-6.0.2-LICENSE.md"
+      ],
+      "installedAt": "node_modules/@atlaskit/tmp-editor-statsig/node_modules/@atlaskit/feature-gate-js-client",
+      "supplements": []
+    },
+    {
+      "name": "@atlaskit/feature-gate-js-client",
+      "version": "8.0.2",
+      "license": "Apache-2.0",
+      "notices": [
+        "licenses/runtime/_atlaskit_feature-gate-js-client-8.0.2-LICENSE.md"
+      ],
+      "installedAt": "node_modules/@atlaskit/feature-gate-js-client",
+      "supplements": []
+    },
+    {
+      "name": "@atlaskit/flag-client",
+      "version": "1.2.2",
+      "license": "Apache-2.0",
+      "notices": [
+        "licenses/runtime/_atlaskit_flag-client-1.2.2-LICENSE.md"
+      ],
+      "installedAt": "node_modules/@atlaskit/flag-client",
+      "supplements": []
+    },
+    {
+      "name": "@atlaskit/interaction-context",
+      "version": "4.2.0",
+      "license": "Apache-2.0",
+      "notices": [
+        "licenses/runtime/_atlaskit_interaction-context-4.2.0-LICENSE.md"
+      ],
+      "installedAt": "node_modules/@atlaskit/tmp-editor-statsig/node_modules/@atlaskit/react-ufo/node_modules/@atlaskit/interaction-context",
+      "supplements": []
+    },
+    {
+      "name": "@atlaskit/platform-feature-flags",
+      "version": "0.3.0",
+      "license": "Apache-2.0",
+      "notices": [],
+      "installedAt": "node_modules/@forge/bridge/node_modules/@atlaskit/platform-feature-flags",
+      "supplements": []
+    },
+    {
+      "name": "@atlaskit/platform-feature-flags",
+      "version": "2.2.2",
+      "license": "Apache-2.0",
+      "notices": [],
+      "installedAt": "node_modules/@atlaskit/platform-feature-flags",
+      "supplements": []
+    },
+    {
+      "name": "@atlaskit/react-compiler-gating",
+      "version": "0.2.7",
+      "license": "Apache-2.0",
+      "notices": [
+        "licenses/runtime/_atlaskit_react-compiler-gating-0.2.7-LICENSE"
+      ],
+      "installedAt": "node_modules/@atlaskit/react-compiler-gating",
+      "supplements": []
+    },
+    {
+      "name": "@atlaskit/react-ufo",
+      "version": "7.13.0",
+      "license": "Apache-2.0",
+      "notices": [
+        "licenses/runtime/_atlaskit_react-ufo-7.13.0-LICENSE.md"
+      ],
+      "installedAt": "node_modules/@atlaskit/tmp-editor-statsig/node_modules/@atlaskit/react-ufo",
+      "supplements": []
+    },
+    {
+      "name": "@atlaskit/tmp-editor-statsig",
+      "version": "147.1.0",
+      "license": "Apache-2.0",
+      "notices": [
+        "licenses/runtime/_atlaskit_tmp-editor-statsig-147.1.0-LICENSE.md"
+      ],
+      "installedAt": "node_modules/@atlaskit/tmp-editor-statsig",
+      "supplements": []
+    },
+    {
+      "name": "@atlaskit/tokens",
+      "version": "1.61.0",
+      "license": "Apache-2.0",
+      "notices": [
+        "licenses/runtime/_atlaskit_tokens-1.61.0-LICENSE"
+      ],
+      "installedAt": "node_modules/@forge/bridge/node_modules/@atlaskit/tokens",
+      "supplements": []
+    },
+    {
+      "name": "@babel/code-frame",
+      "version": "7.29.7",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/_babel_code-frame-7.29.7-LICENSE"
+      ],
+      "installedAt": "node_modules/@babel/code-frame",
+      "supplements": []
+    },
+    {
+      "name": "@babel/generator",
+      "version": "7.29.16",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/_babel_generator-7.29.16-LICENSE"
+      ],
+      "installedAt": "node_modules/@babel/generator",
+      "supplements": []
+    },
+    {
+      "name": "@babel/helper-globals",
+      "version": "7.29.7",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/_babel_helper-globals-7.29.7-LICENSE"
+      ],
+      "installedAt": "node_modules/@babel/helper-globals",
+      "supplements": []
+    },
+    {
+      "name": "@babel/helper-string-parser",
+      "version": "7.29.15",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/_babel_helper-string-parser-7.29.15-LICENSE"
+      ],
+      "installedAt": "node_modules/@babel/helper-string-parser",
+      "supplements": []
+    },
+    {
+      "name": "@babel/helper-validator-identifier",
+      "version": "7.29.7",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/_babel_helper-validator-identifier-7.29.7-LICENSE"
+      ],
+      "installedAt": "node_modules/@babel/helper-validator-identifier",
+      "supplements": []
+    },
+    {
+      "name": "@babel/parser",
+      "version": "7.29.15",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/_babel_parser-7.29.15-LICENSE"
+      ],
+      "installedAt": "node_modules/@babel/parser",
+      "supplements": []
+    },
+    {
+      "name": "@babel/runtime",
+      "version": "7.29.16",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/_babel_runtime-7.29.16-LICENSE"
+      ],
+      "installedAt": "node_modules/@babel/runtime",
+      "supplements": []
+    },
+    {
+      "name": "@babel/template",
+      "version": "7.29.7",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/_babel_template-7.29.7-LICENSE"
+      ],
+      "installedAt": "node_modules/@babel/template",
+      "supplements": []
+    },
+    {
+      "name": "@babel/traverse",
+      "version": "7.29.16",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/_babel_traverse-7.29.16-LICENSE"
+      ],
+      "installedAt": "node_modules/@babel/traverse",
+      "supplements": []
+    },
+    {
+      "name": "@babel/types",
+      "version": "7.29.15",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/_babel_types-7.29.15-LICENSE"
+      ],
+      "installedAt": "node_modules/@babel/types",
+      "supplements": []
+    },
+    {
+      "name": "@forge/api",
+      "version": "8.5.1",
+      "license": "SEE LICENSE IN LICENSE.txt",
+      "notices": [
+        "licenses/runtime/_forge_api-8.5.1-LICENSE.txt"
+      ],
+      "installedAt": "integration/forge/node_modules/@forge/api",
+      "supplements": []
+    },
+    {
+      "name": "@forge/auth",
+      "version": "1.0.0",
+      "license": "SEE LICENSE IN LICENSE.txt",
+      "notices": [
+        "licenses/runtime/_forge_auth-1.0.0-LICENSE.txt"
+      ],
+      "installedAt": "integration/forge/node_modules/@forge/auth",
+      "supplements": []
+    },
+    {
+      "name": "@forge/bridge",
+      "version": "7.4.0",
+      "license": "SEE LICENSE IN LICENSE.txt",
+      "notices": [
+        "licenses/runtime/_forge_bridge-7.4.0-LICENSE.txt"
+      ],
+      "installedAt": "node_modules/@forge/bridge",
+      "supplements": []
+    },
+    {
+      "name": "@forge/egress",
+      "version": "3.0.1",
+      "license": "SEE LICENSE IN LICENSE.txt",
+      "notices": [
+        "licenses/runtime/_forge_egress-3.0.1-LICENSE.txt"
+      ],
+      "installedAt": "integration/forge/node_modules/@forge/egress",
+      "supplements": []
+    },
+    {
+      "name": "@forge/egress",
+      "version": "3.0.1",
+      "license": "SEE LICENSE IN LICENSE.txt",
+      "notices": [
+        "licenses/runtime/_forge_egress-3.0.1-LICENSE.txt"
+      ],
+      "installedAt": "node_modules/@forge/egress",
+      "supplements": []
+    },
+    {
+      "name": "@forge/i18n",
+      "version": "1.0.2",
+      "license": "SEE LICENSE IN LICENSE.txt",
+      "notices": [
+        "licenses/runtime/_forge_i18n-1.0.2-LICENSE.txt"
+      ],
+      "installedAt": "integration/forge/node_modules/@forge/i18n",
+      "supplements": []
+    },
+    {
+      "name": "@forge/i18n",
+      "version": "1.0.2",
+      "license": "SEE LICENSE IN LICENSE.txt",
+      "notices": [
+        "licenses/runtime/_forge_i18n-1.0.2-LICENSE.txt"
+      ],
+      "installedAt": "node_modules/@forge/i18n",
+      "supplements": []
+    },
+    {
+      "name": "@forge/kvs",
+      "version": "2.1.3",
+      "license": "SEE LICENSE IN LICENSE.txt",
+      "notices": [
+        "licenses/runtime/_forge_kvs-2.1.3-LICENSE.txt"
+      ],
+      "installedAt": "integration/forge/node_modules/@forge/kvs",
+      "supplements": []
+    },
+    {
+      "name": "@forge/manifest",
+      "version": "13.9.1",
+      "license": "SEE LICENSE IN LICENSE.txt",
+      "notices": [
+        "licenses/runtime/_forge_manifest-13.9.1-LICENSE.txt"
+      ],
+      "installedAt": "integration/forge/node_modules/@forge/manifest",
+      "supplements": []
+    },
+    {
+      "name": "@forge/manifest",
+      "version": "13.9.1",
+      "license": "SEE LICENSE IN LICENSE.txt",
+      "notices": [
+        "licenses/runtime/_forge_manifest-13.9.1-LICENSE.txt"
+      ],
+      "installedAt": "node_modules/@forge/manifest",
+      "supplements": []
+    },
+    {
+      "name": "@forge/resolver",
+      "version": "2.0.2",
+      "license": "SEE LICENSE IN LICENSE.txt",
+      "notices": [
+        "licenses/runtime/_forge_resolver-2.0.2-LICENSE.txt"
+      ],
+      "installedAt": "integration/forge/node_modules/@forge/resolver",
+      "supplements": []
+    },
+    {
+      "name": "@forge/resolver",
+      "version": "2.0.2",
+      "license": "SEE LICENSE IN LICENSE.txt",
+      "notices": [
+        "licenses/runtime/_forge_resolver-2.0.2-LICENSE.txt"
+      ],
+      "installedAt": "node_modules/@forge/resolver",
+      "supplements": []
+    },
+    {
+      "name": "@forge/util",
+      "version": "4.1.0",
+      "license": "SEE LICENSE IN LICENSE.txt",
+      "notices": [
+        "licenses/runtime/_forge_util-4.1.0-LICENSE.txt"
+      ],
+      "installedAt": "integration/forge/node_modules/@forge/util",
+      "supplements": []
+    },
+    {
+      "name": "@jridgewell/gen-mapping",
+      "version": "0.3.13",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/_jridgewell_gen-mapping-0.3.13-LICENSE"
+      ],
+      "installedAt": "node_modules/@jridgewell/gen-mapping",
+      "supplements": []
+    },
+    {
+      "name": "@jridgewell/resolve-uri",
+      "version": "3.1.3",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/_jridgewell_resolve-uri-3.1.3-LICENSE"
+      ],
+      "installedAt": "node_modules/@jridgewell/resolve-uri",
+      "supplements": []
+    },
+    {
+      "name": "@jridgewell/sourcemap-codec",
+      "version": "1.6.0",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/_jridgewell_sourcemap-codec-1.6.0-LICENSE"
+      ],
+      "installedAt": "node_modules/@jridgewell/sourcemap-codec",
+      "supplements": []
+    },
+    {
+      "name": "@jridgewell/trace-mapping",
+      "version": "0.3.31",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/_jridgewell_trace-mapping-0.3.31-LICENSE"
+      ],
+      "installedAt": "node_modules/@jridgewell/trace-mapping",
+      "supplements": []
+    },
+    {
+      "name": "@noble/hashes",
+      "version": "2.4.0",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/_noble_hashes-2.4.0-LICENSE"
+      ],
+      "installedAt": "node_modules/@noble/hashes",
+      "supplements": []
+    },
+    {
+      "name": "@opentelemetry/api",
+      "version": "1.10.0",
+      "license": "Apache-2.0",
+      "notices": [
+        "licenses/runtime/_opentelemetry_api-1.10.0-LICENSE"
+      ],
+      "installedAt": "node_modules/@opentelemetry/api",
+      "supplements": []
+    },
+    {
+      "name": "@sentry-internal/tracing",
+      "version": "7.106.0",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/_sentry-internal_tracing-7.106.0-LICENSE"
+      ],
+      "installedAt": "integration/forge/node_modules/@sentry-internal/tracing",
+      "supplements": []
+    },
+    {
+      "name": "@sentry-internal/tracing",
+      "version": "7.106.0",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/_sentry-internal_tracing-7.106.0-LICENSE"
+      ],
+      "installedAt": "node_modules/@sentry-internal/tracing",
+      "supplements": []
+    },
+    {
+      "name": "@sentry/core",
+      "version": "7.106.0",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/_sentry_core-7.106.0-LICENSE"
+      ],
+      "installedAt": "integration/forge/node_modules/@sentry/core",
+      "supplements": []
+    },
+    {
+      "name": "@sentry/core",
+      "version": "7.106.0",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/_sentry_core-7.106.0-LICENSE"
+      ],
+      "installedAt": "node_modules/@sentry/core",
+      "supplements": []
+    },
+    {
+      "name": "@sentry/node",
+      "version": "7.106.0",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/_sentry_node-7.106.0-LICENSE"
+      ],
+      "installedAt": "integration/forge/node_modules/@sentry/node",
+      "supplements": []
+    },
+    {
+      "name": "@sentry/node",
+      "version": "7.106.0",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/_sentry_node-7.106.0-LICENSE"
+      ],
+      "installedAt": "node_modules/@sentry/node",
+      "supplements": []
+    },
+    {
+      "name": "@sentry/types",
+      "version": "7.106.0",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/_sentry_types-7.106.0-LICENSE"
+      ],
+      "installedAt": "integration/forge/node_modules/@sentry/types",
+      "supplements": []
+    },
+    {
+      "name": "@sentry/types",
+      "version": "7.106.0",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/_sentry_types-7.106.0-LICENSE"
+      ],
+      "installedAt": "node_modules/@sentry/types",
+      "supplements": []
+    },
+    {
+      "name": "@sentry/utils",
+      "version": "7.106.0",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/_sentry_utils-7.106.0-LICENSE"
+      ],
+      "installedAt": "integration/forge/node_modules/@sentry/utils",
+      "supplements": []
+    },
+    {
+      "name": "@sentry/utils",
+      "version": "7.106.0",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/_sentry_utils-7.106.0-LICENSE"
+      ],
+      "installedAt": "node_modules/@sentry/utils",
+      "supplements": []
+    },
+    {
+      "name": "@statsig/client-core",
+      "version": "3.30.2",
+      "license": "ISC",
+      "notices": [],
+      "installedAt": "node_modules/@statsig/client-core",
+      "supplements": []
+    },
+    {
+      "name": "@statsig/js-client",
+      "version": "3.30.2",
+      "license": "ISC",
+      "notices": [
+        "licenses/runtime/_statsig_js-client-3.30.2-LICENSE"
+      ],
+      "installedAt": "node_modules/@statsig/js-client",
+      "supplements": []
+    },
+    {
+      "name": "@types/history",
+      "version": "4.7.11",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/_types_history-4.7.11-LICENSE"
+      ],
+      "installedAt": "node_modules/@types/history",
+      "supplements": []
+    },
+    {
+      "name": "@types/iframe-resizer",
+      "version": "3.5.13",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/_types_iframe-resizer-3.5.13-LICENSE"
+      ],
+      "installedAt": "node_modules/@types/iframe-resizer",
+      "supplements": []
+    },
+    {
+      "name": "@types/linkify-it",
+      "version": "5.0.0",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/_types_linkify-it-5.0.0-LICENSE"
+      ],
+      "installedAt": "node_modules/@types/linkify-it",
+      "supplements": []
+    },
+    {
+      "name": "@types/markdown-it",
+      "version": "14.2.0",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/_types_markdown-it-14.2.0-LICENSE"
+      ],
+      "installedAt": "node_modules/@types/markdown-it",
+      "supplements": []
+    },
+    {
+      "name": "@types/mdurl",
+      "version": "2.0.0",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/_types_mdurl-2.0.0-LICENSE"
+      ],
+      "installedAt": "node_modules/@types/mdurl",
+      "supplements": []
+    },
+    {
+      "name": "@types/react",
+      "version": "19.3.3",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/_types_react-19.3.3-LICENSE"
+      ],
+      "installedAt": "node_modules/@types/react",
+      "supplements": []
+    },
+    {
+      "name": "ajv",
+      "version": "8.20.0",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/ajv-8.20.0-LICENSE"
+      ],
+      "installedAt": "integration/forge/node_modules/ajv",
+      "supplements": []
+    },
+    {
+      "name": "ajv",
+      "version": "8.20.0",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/ajv-8.20.0-LICENSE"
+      ],
+      "installedAt": "node_modules/ajv",
+      "supplements": []
+    },
+    {
+      "name": "ajv-formats",
+      "version": "2.1.1",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/ajv-formats-2.1.1-LICENSE"
+      ],
+      "installedAt": "integration/forge/node_modules/ajv-formats",
+      "supplements": []
+    },
+    {
+      "name": "ajv-formats",
+      "version": "2.1.1",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/ajv-formats-2.1.1-LICENSE"
+      ],
+      "installedAt": "node_modules/ajv-formats",
+      "supplements": []
+    },
+    {
+      "name": "argparse",
+      "version": "2.0.1",
+      "license": "Python-2.0",
+      "notices": [
+        "licenses/runtime/argparse-2.0.1-LICENSE"
+      ],
+      "installedAt": "node_modules/argparse",
+      "supplements": []
+    },
+    {
+      "name": "balanced-match",
+      "version": "4.0.4",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/balanced-match-4.0.4-LICENSE.md"
+      ],
+      "installedAt": "integration/forge/node_modules/balanced-match",
+      "supplements": []
+    },
+    {
+      "name": "balanced-match",
+      "version": "4.0.4",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/balanced-match-4.0.4-LICENSE.md"
+      ],
+      "installedAt": "node_modules/balanced-match",
+      "supplements": []
+    },
+    {
+      "name": "bind-event-listener",
+      "version": "3.0.0",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/bind-event-listener-3.0.0-LICENSE"
+      ],
+      "installedAt": "node_modules/bind-event-listener",
+      "supplements": []
+    },
+    {
+      "name": "boolbase",
+      "version": "1.0.0",
+      "license": "ISC",
+      "notices": [],
+      "installedAt": "integration/forge/node_modules/boolbase",
+      "supplements": []
+    },
+    {
+      "name": "boolbase",
+      "version": "1.0.0",
+      "license": "ISC",
+      "notices": [],
+      "installedAt": "node_modules/boolbase",
+      "supplements": []
+    },
+    {
+      "name": "bowser-ultralight",
+      "version": "1.0.6",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/bowser-ultralight-1.0.6-LICENSE"
+      ],
+      "installedAt": "node_modules/bowser-ultralight",
+      "supplements": []
+    },
+    {
+      "name": "brace-expansion",
+      "version": "5.1.2",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/brace-expansion-5.1.2-LICENSE"
+      ],
+      "installedAt": "integration/forge/node_modules/brace-expansion",
+      "supplements": []
+    },
+    {
+      "name": "brace-expansion",
+      "version": "5.1.2",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/brace-expansion-5.1.2-LICENSE"
+      ],
+      "installedAt": "node_modules/brace-expansion",
+      "supplements": []
+    },
+    {
+      "name": "cheerio",
+      "version": "1.2.0",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/cheerio-1.2.0-LICENSE"
+      ],
+      "installedAt": "integration/forge/node_modules/cheerio",
+      "supplements": []
+    },
+    {
+      "name": "cheerio",
+      "version": "1.2.0",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/cheerio-1.2.0-LICENSE"
+      ],
+      "installedAt": "node_modules/cheerio",
+      "supplements": []
+    },
+    {
+      "name": "cheerio-select",
+      "version": "2.1.0",
+      "license": "BSD-2-Clause",
+      "notices": [
+        "licenses/runtime/cheerio-select-2.1.0-LICENSE"
+      ],
+      "installedAt": "integration/forge/node_modules/cheerio-select",
+      "supplements": []
+    },
+    {
+      "name": "cheerio-select",
+      "version": "2.1.0",
+      "license": "BSD-2-Clause",
+      "notices": [
+        "licenses/runtime/cheerio-select-2.1.0-LICENSE"
+      ],
+      "installedAt": "node_modules/cheerio-select",
+      "supplements": []
+    },
+    {
+      "name": "css-color-names",
+      "version": "0.0.4",
+      "license": "MIT",
+      "notices": [],
+      "installedAt": "node_modules/css-color-names",
+      "supplements": []
+    },
+    {
+      "name": "css-select",
+      "version": "5.2.2",
+      "license": "BSD-2-Clause",
+      "notices": [
+        "licenses/runtime/css-select-5.2.2-LICENSE"
+      ],
+      "installedAt": "integration/forge/node_modules/css-select",
+      "supplements": []
+    },
+    {
+      "name": "css-select",
+      "version": "5.2.2",
+      "license": "BSD-2-Clause",
+      "notices": [
+        "licenses/runtime/css-select-5.2.2-LICENSE"
+      ],
+      "installedAt": "node_modules/css-select",
+      "supplements": []
+    },
+    {
+      "name": "css-what",
+      "version": "6.2.2",
+      "license": "BSD-2-Clause",
+      "notices": [
+        "licenses/runtime/css-what-6.2.2-LICENSE"
+      ],
+      "installedAt": "integration/forge/node_modules/css-what",
+      "supplements": []
+    },
+    {
+      "name": "css-what",
+      "version": "6.2.2",
+      "license": "BSD-2-Clause",
+      "notices": [
+        "licenses/runtime/css-what-6.2.2-LICENSE"
+      ],
+      "installedAt": "node_modules/css-what",
+      "supplements": []
+    },
+    {
+      "name": "csstype",
+      "version": "3.2.4",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/csstype-3.2.4-LICENSE"
+      ],
+      "installedAt": "node_modules/csstype",
+      "supplements": []
+    },
+    {
+      "name": "debug",
+      "version": "4.4.3",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/debug-4.4.3-LICENSE"
+      ],
+      "installedAt": "node_modules/debug",
+      "supplements": []
+    },
+    {
+      "name": "dom-serializer",
+      "version": "2.0.0",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/dom-serializer-2.0.0-LICENSE"
+      ],
+      "installedAt": "integration/forge/node_modules/dom-serializer",
+      "supplements": []
+    },
+    {
+      "name": "dom-serializer",
+      "version": "2.0.0",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/dom-serializer-2.0.0-LICENSE"
+      ],
+      "installedAt": "node_modules/dom-serializer",
+      "supplements": []
+    },
+    {
+      "name": "domelementtype",
+      "version": "2.3.0",
+      "license": "BSD-2-Clause",
+      "notices": [
+        "licenses/runtime/domelementtype-2.3.0-LICENSE"
+      ],
+      "installedAt": "integration/forge/node_modules/domelementtype",
+      "supplements": []
+    },
+    {
+      "name": "domelementtype",
+      "version": "2.3.0",
+      "license": "BSD-2-Clause",
+      "notices": [
+        "licenses/runtime/domelementtype-2.3.0-LICENSE"
+      ],
+      "installedAt": "node_modules/domelementtype",
+      "supplements": []
+    },
+    {
+      "name": "domhandler",
+      "version": "5.0.3",
+      "license": "BSD-2-Clause",
+      "notices": [
+        "licenses/runtime/domhandler-5.0.3-LICENSE"
+      ],
+      "installedAt": "integration/forge/node_modules/domhandler",
+      "supplements": []
+    },
+    {
+      "name": "domhandler",
+      "version": "5.0.3",
+      "license": "BSD-2-Clause",
+      "notices": [
+        "licenses/runtime/domhandler-5.0.3-LICENSE"
+      ],
+      "installedAt": "node_modules/domhandler",
+      "supplements": []
+    },
+    {
+      "name": "domutils",
+      "version": "3.2.2",
+      "license": "BSD-2-Clause",
+      "notices": [
+        "licenses/runtime/domutils-3.2.2-LICENSE"
+      ],
+      "installedAt": "integration/forge/node_modules/domutils",
+      "supplements": []
+    },
+    {
+      "name": "domutils",
+      "version": "3.2.2",
+      "license": "BSD-2-Clause",
+      "notices": [
+        "licenses/runtime/domutils-3.2.2-LICENSE"
+      ],
+      "installedAt": "node_modules/domutils",
+      "supplements": []
+    },
+    {
+      "name": "encoding-sniffer",
+      "version": "0.2.1",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/encoding-sniffer-0.2.1-LICENSE"
+      ],
+      "installedAt": "integration/forge/node_modules/encoding-sniffer",
+      "supplements": []
+    },
+    {
+      "name": "encoding-sniffer",
+      "version": "0.2.1",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/encoding-sniffer-0.2.1-LICENSE"
+      ],
+      "installedAt": "node_modules/encoding-sniffer",
+      "supplements": []
+    },
+    {
+      "name": "entities",
+      "version": "4.5.0",
+      "license": "BSD-2-Clause",
+      "notices": [
+        "licenses/runtime/entities-4.5.0-LICENSE"
+      ],
+      "installedAt": "integration/forge/node_modules/entities",
+      "supplements": []
+    },
+    {
+      "name": "entities",
+      "version": "4.5.0",
+      "license": "BSD-2-Clause",
+      "notices": [
+        "licenses/runtime/entities-4.5.0-LICENSE"
+      ],
+      "installedAt": "node_modules/entities",
+      "supplements": []
+    },
+    {
+      "name": "entities",
+      "version": "6.0.1",
+      "license": "BSD-2-Clause",
+      "notices": [
+        "licenses/runtime/entities-6.0.1-LICENSE"
+      ],
+      "installedAt": "integration/forge/node_modules/parse5/node_modules/entities",
+      "supplements": []
+    },
+    {
+      "name": "entities",
+      "version": "6.0.1",
+      "license": "BSD-2-Clause",
+      "notices": [
+        "licenses/runtime/entities-6.0.1-LICENSE"
+      ],
+      "installedAt": "node_modules/parse5/node_modules/entities",
+      "supplements": []
+    },
+    {
+      "name": "entities",
+      "version": "7.0.1",
+      "license": "BSD-2-Clause",
+      "notices": [
+        "licenses/runtime/entities-7.0.1-LICENSE"
+      ],
+      "installedAt": "integration/forge/node_modules/htmlparser2/node_modules/entities",
+      "supplements": []
+    },
+    {
+      "name": "entities",
+      "version": "7.0.1",
+      "license": "BSD-2-Clause",
+      "notices": [
+        "licenses/runtime/entities-7.0.1-LICENSE"
+      ],
+      "installedAt": "node_modules/htmlparser2/node_modules/entities",
+      "supplements": []
+    },
+    {
+      "name": "eventemitter3",
+      "version": "4.0.7",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/eventemitter3-4.0.7-LICENSE"
+      ],
+      "installedAt": "node_modules/eventemitter3",
+      "supplements": []
+    },
+    {
+      "name": "fast-deep-equal",
+      "version": "3.1.3",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/fast-deep-equal-3.1.3-LICENSE"
+      ],
+      "installedAt": "integration/forge/node_modules/fast-deep-equal",
+      "supplements": []
+    },
+    {
+      "name": "fast-deep-equal",
+      "version": "3.1.3",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/fast-deep-equal-3.1.3-LICENSE"
+      ],
+      "installedAt": "node_modules/fast-deep-equal",
+      "supplements": []
+    },
+    {
+      "name": "fast-uri",
+      "version": "3.1.9",
+      "license": "BSD-3-Clause",
+      "notices": [
+        "licenses/runtime/fast-uri-3.1.9-LICENSE"
+      ],
+      "installedAt": "integration/forge/node_modules/fast-uri",
+      "supplements": []
+    },
+    {
+      "name": "fast-uri",
+      "version": "3.1.9",
+      "license": "BSD-3-Clause",
+      "notices": [
+        "licenses/runtime/fast-uri-3.1.9-LICENSE"
+      ],
+      "installedAt": "node_modules/fast-uri",
+      "supplements": []
+    },
+    {
+      "name": "glob",
+      "version": "13.0.7",
+      "license": "BlueOak-1.0.0",
+      "notices": [
+        "licenses/runtime/glob-13.0.7-LICENSE.md"
+      ],
+      "installedAt": "integration/forge/node_modules/glob",
+      "supplements": []
+    },
+    {
+      "name": "glob",
+      "version": "13.0.7",
+      "license": "BlueOak-1.0.0",
+      "notices": [
+        "licenses/runtime/glob-13.0.7-LICENSE.md"
+      ],
+      "installedAt": "node_modules/glob",
+      "supplements": []
+    },
+    {
+      "name": "hash-wasm",
+      "version": "4.13.0",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/hash-wasm-4.13.0-LICENSE"
+      ],
+      "installedAt": "node_modules/hash-wasm",
+      "supplements": []
+    },
+    {
+      "name": "headers-utils",
+      "version": "3.0.2",
+      "license": "MIT",
+      "notices": [],
+      "installedAt": "integration/forge/node_modules/headers-utils",
+      "supplements": []
+    },
+    {
+      "name": "htmlparser2",
+      "version": "10.1.0",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/htmlparser2-10.1.0-LICENSE"
+      ],
+      "installedAt": "integration/forge/node_modules/htmlparser2",
+      "supplements": []
+    },
+    {
+      "name": "htmlparser2",
+      "version": "10.1.0",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/htmlparser2-10.1.0-LICENSE"
+      ],
+      "installedAt": "node_modules/htmlparser2",
+      "supplements": []
+    },
+    {
+      "name": "iconv-lite",
+      "version": "0.6.3",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/iconv-lite-0.6.3-LICENSE"
+      ],
+      "installedAt": "integration/forge/node_modules/iconv-lite",
+      "supplements": []
+    },
+    {
+      "name": "iconv-lite",
+      "version": "0.6.3",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/iconv-lite-0.6.3-LICENSE"
+      ],
+      "installedAt": "node_modules/iconv-lite",
+      "supplements": []
+    },
+    {
+      "name": "iframe-resizer",
+      "version": "4.4.5",
+      "license": "MIT",
+      "notices": [],
+      "installedAt": "node_modules/iframe-resizer",
+      "supplements": [
+        "licenses/runtime/iframe-resizer-4.4.5-MIT-supplement.txt"
+      ]
+    },
+    {
+      "name": "js-tokens",
+      "version": "4.0.0",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/js-tokens-4.0.0-LICENSE"
+      ],
+      "installedAt": "node_modules/js-tokens",
+      "supplements": []
+    },
+    {
+      "name": "jsesc",
+      "version": "3.1.0",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/jsesc-3.1.0-LICENSE-MIT.txt"
+      ],
+      "installedAt": "node_modules/jsesc",
+      "supplements": []
+    },
+    {
+      "name": "json-schema-traverse",
+      "version": "1.0.0",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/json-schema-traverse-1.0.0-LICENSE"
+      ],
+      "installedAt": "integration/forge/node_modules/json-schema-traverse",
+      "supplements": []
+    },
+    {
+      "name": "json-schema-traverse",
+      "version": "1.0.0",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/json-schema-traverse-1.0.0-LICENSE"
+      ],
+      "installedAt": "node_modules/json-schema-traverse",
+      "supplements": []
+    },
+    {
+      "name": "linkify-it",
+      "version": "5.0.2",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/linkify-it-5.0.2-LICENSE"
+      ],
+      "installedAt": "node_modules/linkify-it",
+      "supplements": []
+    },
+    {
+      "name": "lodash",
+      "version": "4.18.1",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/lodash-4.18.1-LICENSE"
+      ],
+      "installedAt": "integration/forge/node_modules/lodash",
+      "supplements": []
+    },
+    {
+      "name": "lodash",
+      "version": "4.18.1",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/lodash-4.18.1-LICENSE"
+      ],
+      "installedAt": "node_modules/lodash",
+      "supplements": []
+    },
+    {
+      "name": "loose-envify",
+      "version": "1.4.0",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/loose-envify-1.4.0-LICENSE"
+      ],
+      "installedAt": "node_modules/loose-envify",
+      "supplements": []
+    },
+    {
+      "name": "lru-cache",
+      "version": "11.5.4",
+      "license": "BlueOak-1.0.0",
+      "notices": [
+        "licenses/runtime/lru-cache-11.5.4-LICENSE.md"
+      ],
+      "installedAt": "integration/forge/node_modules/lru-cache",
+      "supplements": []
+    },
+    {
+      "name": "lru-cache",
+      "version": "11.5.4",
+      "license": "BlueOak-1.0.0",
+      "notices": [
+        "licenses/runtime/lru-cache-11.5.4-LICENSE.md"
+      ],
+      "installedAt": "node_modules/path-scurry/node_modules/lru-cache",
+      "supplements": []
+    },
+    {
+      "name": "lucide-react",
+      "version": "0.468.0",
+      "license": "ISC",
+      "notices": [
+        "licenses/runtime/lucide-react-0.468.0-LICENSE"
+      ],
+      "installedAt": "node_modules/lucide-react",
+      "supplements": []
+    },
+    {
+      "name": "markdown-it",
+      "version": "14.3.3",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/markdown-it-14.3.3-LICENSE"
+      ],
+      "installedAt": "node_modules/markdown-it",
+      "supplements": []
+    },
+    {
+      "name": "mdurl",
+      "version": "2.1.0",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/mdurl-2.1.0-LICENSE"
+      ],
+      "installedAt": "node_modules/mdurl",
+      "supplements": []
+    },
+    {
+      "name": "memoize-one",
+      "version": "6.0.0",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/memoize-one-6.0.0-LICENSE"
+      ],
+      "installedAt": "node_modules/memoize-one",
+      "supplements": []
+    },
+    {
+      "name": "mime-db",
+      "version": "1.52.0",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/mime-db-1.52.0-LICENSE"
+      ],
+      "installedAt": "integration/forge/node_modules/mime-db",
+      "supplements": []
+    },
+    {
+      "name": "mime-db",
+      "version": "1.52.0",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/mime-db-1.52.0-LICENSE"
+      ],
+      "installedAt": "node_modules/mime-db",
+      "supplements": []
+    },
+    {
+      "name": "mime-types",
+      "version": "2.1.35",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/mime-types-2.1.35-LICENSE"
+      ],
+      "installedAt": "integration/forge/node_modules/mime-types",
+      "supplements": []
+    },
+    {
+      "name": "mime-types",
+      "version": "2.1.35",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/mime-types-2.1.35-LICENSE"
+      ],
+      "installedAt": "node_modules/mime-types",
+      "supplements": []
+    },
+    {
+      "name": "minimatch",
+      "version": "10.2.6",
+      "license": "BlueOak-1.0.0",
+      "notices": [
+        "licenses/runtime/minimatch-10.2.6-LICENSE.md"
+      ],
+      "installedAt": "integration/forge/node_modules/minimatch",
+      "supplements": []
+    },
+    {
+      "name": "minimatch",
+      "version": "10.2.6",
+      "license": "BlueOak-1.0.0",
+      "notices": [
+        "licenses/runtime/minimatch-10.2.6-LICENSE.md"
+      ],
+      "installedAt": "node_modules/minimatch",
+      "supplements": []
+    },
+    {
+      "name": "minipass",
+      "version": "7.1.3",
+      "license": "BlueOak-1.0.0",
+      "notices": [
+        "licenses/runtime/minipass-7.1.3-LICENSE.md"
+      ],
+      "installedAt": "integration/forge/node_modules/minipass",
+      "supplements": []
+    },
+    {
+      "name": "minipass",
+      "version": "7.1.3",
+      "license": "BlueOak-1.0.0",
+      "notices": [
+        "licenses/runtime/minipass-7.1.3-LICENSE.md"
+      ],
+      "installedAt": "node_modules/minipass",
+      "supplements": []
+    },
+    {
+      "name": "ms",
+      "version": "2.1.3",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/ms-2.1.3-license.md"
+      ],
+      "installedAt": "node_modules/ms",
+      "supplements": []
+    },
+    {
+      "name": "nth-check",
+      "version": "2.1.1",
+      "license": "BSD-2-Clause",
+      "notices": [
+        "licenses/runtime/nth-check-2.1.1-LICENSE"
+      ],
+      "installedAt": "integration/forge/node_modules/nth-check",
+      "supplements": []
+    },
+    {
+      "name": "nth-check",
+      "version": "2.1.1",
+      "license": "BSD-2-Clause",
+      "notices": [
+        "licenses/runtime/nth-check-2.1.1-LICENSE"
+      ],
+      "installedAt": "node_modules/nth-check",
+      "supplements": []
+    },
+    {
+      "name": "orderedmap",
+      "version": "2.1.1",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/orderedmap-2.1.1-LICENSE"
+      ],
+      "installedAt": "node_modules/orderedmap",
+      "supplements": []
+    },
+    {
+      "name": "parse5",
+      "version": "7.3.0",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/parse5-7.3.0-LICENSE"
+      ],
+      "installedAt": "integration/forge/node_modules/parse5",
+      "supplements": []
+    },
+    {
+      "name": "parse5",
+      "version": "7.3.0",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/parse5-7.3.0-LICENSE"
+      ],
+      "installedAt": "node_modules/parse5",
+      "supplements": []
+    },
+    {
+      "name": "parse5-htmlparser2-tree-adapter",
+      "version": "7.1.0",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/parse5-htmlparser2-tree-adapter-7.1.0-LICENSE"
+      ],
+      "installedAt": "integration/forge/node_modules/parse5-htmlparser2-tree-adapter",
+      "supplements": []
+    },
+    {
+      "name": "parse5-htmlparser2-tree-adapter",
+      "version": "7.1.0",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/parse5-htmlparser2-tree-adapter-7.1.0-LICENSE"
+      ],
+      "installedAt": "node_modules/parse5-htmlparser2-tree-adapter",
+      "supplements": []
+    },
+    {
+      "name": "parse5-parser-stream",
+      "version": "7.1.2",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/parse5-parser-stream-7.1.2-LICENSE"
+      ],
+      "installedAt": "integration/forge/node_modules/parse5-parser-stream",
+      "supplements": []
+    },
+    {
+      "name": "parse5-parser-stream",
+      "version": "7.1.2",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/parse5-parser-stream-7.1.2-LICENSE"
+      ],
+      "installedAt": "node_modules/parse5-parser-stream",
+      "supplements": []
+    },
+    {
+      "name": "path-scurry",
+      "version": "2.0.2",
+      "license": "BlueOak-1.0.0",
+      "notices": [
+        "licenses/runtime/path-scurry-2.0.2-LICENSE.md"
+      ],
+      "installedAt": "integration/forge/node_modules/path-scurry",
+      "supplements": []
+    },
+    {
+      "name": "path-scurry",
+      "version": "2.0.2",
+      "license": "BlueOak-1.0.0",
+      "notices": [
+        "licenses/runtime/path-scurry-2.0.2-LICENSE.md"
+      ],
+      "installedAt": "node_modules/path-scurry",
+      "supplements": []
+    },
+    {
+      "name": "picocolors",
+      "version": "1.1.1",
+      "license": "ISC",
+      "notices": [
+        "licenses/runtime/picocolors-1.1.1-LICENSE"
+      ],
+      "installedAt": "node_modules/picocolors",
+      "supplements": []
+    },
+    {
+      "name": "prosemirror-commands",
+      "version": "1.7.1",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/prosemirror-commands-1.7.1-LICENSE"
+      ],
+      "installedAt": "node_modules/prosemirror-commands",
+      "supplements": []
+    },
+    {
+      "name": "prosemirror-dropcursor",
+      "version": "1.8.2",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/prosemirror-dropcursor-1.8.2-LICENSE"
+      ],
+      "installedAt": "node_modules/prosemirror-dropcursor",
+      "supplements": []
+    },
+    {
+      "name": "prosemirror-history",
+      "version": "1.5.0",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/prosemirror-history-1.5.0-LICENSE"
+      ],
+      "installedAt": "node_modules/prosemirror-history",
+      "supplements": []
+    },
+    {
+      "name": "prosemirror-keymap",
+      "version": "1.2.3",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/prosemirror-keymap-1.2.3-LICENSE"
+      ],
+      "installedAt": "node_modules/prosemirror-keymap",
+      "supplements": []
+    },
+    {
+      "name": "prosemirror-markdown",
+      "version": "1.13.2",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/prosemirror-markdown-1.13.2-LICENSE"
+      ],
+      "installedAt": "node_modules/prosemirror-markdown",
+      "supplements": []
+    },
+    {
+      "name": "prosemirror-model",
+      "version": "1.25.4",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/prosemirror-model-1.25.4-LICENSE"
+      ],
+      "installedAt": "node_modules/prosemirror-model",
+      "supplements": []
+    },
+    {
+      "name": "prosemirror-state",
+      "version": "1.4.4",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/prosemirror-state-1.4.4-LICENSE"
+      ],
+      "installedAt": "node_modules/prosemirror-state",
+      "supplements": []
+    },
+    {
+      "name": "prosemirror-transform",
+      "version": "1.10.5",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/prosemirror-transform-1.10.5-LICENSE"
+      ],
+      "installedAt": "node_modules/prosemirror-transform",
+      "supplements": []
+    },
+    {
+      "name": "prosemirror-utils",
+      "version": "1.2.2",
+      "license": "Apache-2.0",
+      "notices": [
+        "licenses/runtime/prosemirror-utils-1.2.2-LICENSE"
+      ],
+      "installedAt": "node_modules/prosemirror-utils",
+      "supplements": []
+    },
+    {
+      "name": "prosemirror-view",
+      "version": "1.41.5",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/prosemirror-view-1.41.5-LICENSE"
+      ],
+      "installedAt": "node_modules/prosemirror-view",
+      "supplements": []
+    },
+    {
+      "name": "punycode.js",
+      "version": "2.3.1",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/punycode.js-2.3.1-LICENSE-MIT.txt"
+      ],
+      "installedAt": "node_modules/punycode.js",
+      "supplements": []
+    },
+    {
+      "name": "react",
+      "version": "18.3.1",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/react-18.3.1-LICENSE"
+      ],
+      "installedAt": "node_modules/@forge/bridge/node_modules/react",
+      "supplements": []
+    },
+    {
+      "name": "react",
+      "version": "19.3.1",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/react-19.3.1-LICENSE"
+      ],
+      "installedAt": "node_modules/react",
+      "supplements": []
+    },
+    {
+      "name": "react-dom",
+      "version": "19.3.1",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/react-dom-19.3.1-LICENSE"
+      ],
+      "installedAt": "node_modules/react-dom",
+      "supplements": []
+    },
+    {
+      "name": "react-uid",
+      "version": "2.4.0",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/react-uid-2.4.0-LICENSE"
+      ],
+      "installedAt": "node_modules/react-uid",
+      "supplements": []
+    },
+    {
+      "name": "require-from-string",
+      "version": "2.0.2",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/require-from-string-2.0.2-license"
+      ],
+      "installedAt": "integration/forge/node_modules/require-from-string",
+      "supplements": []
+    },
+    {
+      "name": "require-from-string",
+      "version": "2.0.2",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/require-from-string-2.0.2-license"
+      ],
+      "installedAt": "node_modules/require-from-string",
+      "supplements": []
+    },
+    {
+      "name": "rope-sequence",
+      "version": "1.3.4",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/rope-sequence-1.3.4-LICENSE"
+      ],
+      "installedAt": "node_modules/rope-sequence",
+      "supplements": []
+    },
+    {
+      "name": "safer-buffer",
+      "version": "2.1.2",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/safer-buffer-2.1.2-LICENSE"
+      ],
+      "installedAt": "integration/forge/node_modules/safer-buffer",
+      "supplements": []
+    },
+    {
+      "name": "safer-buffer",
+      "version": "2.1.2",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/safer-buffer-2.1.2-LICENSE"
+      ],
+      "installedAt": "node_modules/safer-buffer",
+      "supplements": []
+    },
+    {
+      "name": "scheduler",
+      "version": "0.23.2",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/scheduler-0.23.2-LICENSE"
+      ],
+      "installedAt": "node_modules/@atlaskit/tmp-editor-statsig/node_modules/scheduler",
+      "supplements": []
+    },
+    {
+      "name": "scheduler",
+      "version": "0.28.0",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/scheduler-0.28.0-LICENSE"
+      ],
+      "installedAt": "node_modules/scheduler",
+      "supplements": []
+    },
+    {
+      "name": "tslib",
+      "version": "2.9.1",
+      "license": "0BSD",
+      "notices": [
+        "licenses/runtime/tslib-2.9.1-LICENSE.txt"
+      ],
+      "installedAt": "integration/forge/node_modules/tslib",
+      "supplements": []
+    },
+    {
+      "name": "tslib",
+      "version": "2.9.1",
+      "license": "0BSD",
+      "notices": [
+        "licenses/runtime/tslib-2.9.1-LICENSE.txt"
+      ],
+      "installedAt": "node_modules/tslib",
+      "supplements": []
+    },
+    {
+      "name": "typescript",
+      "version": "5.9.3",
+      "license": "Apache-2.0",
+      "notices": [
+        "licenses/runtime/typescript-5.9.3-LICENSE.txt"
+      ],
+      "installedAt": "node_modules/typescript",
+      "supplements": []
+    },
+    {
+      "name": "uc.micro",
+      "version": "2.1.0",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/uc.micro-2.1.0-LICENSE.txt"
+      ],
+      "installedAt": "node_modules/uc.micro",
+      "supplements": []
+    },
+    {
+      "name": "undici",
+      "version": "7.30.2",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/undici-7.30.2-LICENSE"
+      ],
+      "installedAt": "integration/forge/node_modules/undici",
+      "supplements": []
+    },
+    {
+      "name": "undici",
+      "version": "7.30.2",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/undici-7.30.2-LICENSE"
+      ],
+      "installedAt": "node_modules/undici",
+      "supplements": []
+    },
+    {
+      "name": "uuid",
+      "version": "11.1.1",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/uuid-11.1.1-LICENSE.md"
+      ],
+      "installedAt": "node_modules/uuid",
+      "supplements": []
+    },
+    {
+      "name": "w3c-keyname",
+      "version": "2.2.8",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/w3c-keyname-2.2.8-LICENSE"
+      ],
+      "installedAt": "node_modules/w3c-keyname",
+      "supplements": []
+    },
+    {
+      "name": "whatwg-encoding",
+      "version": "3.1.1",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/whatwg-encoding-3.1.1-LICENSE.txt"
+      ],
+      "installedAt": "integration/forge/node_modules/whatwg-encoding",
+      "supplements": []
+    },
+    {
+      "name": "whatwg-encoding",
+      "version": "3.1.1",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/whatwg-encoding-3.1.1-LICENSE.txt"
+      ],
+      "installedAt": "node_modules/whatwg-encoding",
+      "supplements": []
+    },
+    {
+      "name": "whatwg-mimetype",
+      "version": "4.0.0",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/whatwg-mimetype-4.0.0-LICENSE.txt"
+      ],
+      "installedAt": "integration/forge/node_modules/whatwg-mimetype",
+      "supplements": []
+    },
+    {
+      "name": "whatwg-mimetype",
+      "version": "4.0.0",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/whatwg-mimetype-4.0.0-LICENSE.txt"
+      ],
+      "installedAt": "node_modules/whatwg-mimetype",
+      "supplements": []
+    },
+    {
+      "name": "yaml",
+      "version": "2.9.1",
+      "license": "ISC",
+      "notices": [
+        "licenses/runtime/yaml-2.9.1-LICENSE"
+      ],
+      "installedAt": "integration/forge/node_modules/yaml",
+      "supplements": []
+    },
+    {
+      "name": "yaml",
+      "version": "2.9.1",
+      "license": "ISC",
+      "notices": [
+        "licenses/runtime/yaml-2.9.1-LICENSE"
+      ],
+      "installedAt": "node_modules/yaml",
+      "supplements": []
+    },
+    {
+      "name": "zod",
+      "version": "4.6.7",
+      "license": "MIT",
+      "notices": [
+        "licenses/runtime/zod-4.6.7-LICENSE"
+      ],
+      "installedAt": "node_modules/zod",
+      "supplements": []
+    }
+  ],
+  "withoutPublisherNoticeFile": [
+    {
+      "name": "@atlaskit/adf-schema-generator",
+      "version": "4.0.4",
+      "license": "Apache-2.0",
+      "supplements": []
+    },
+    {
+      "name": "@atlaskit/platform-feature-flags",
+      "version": "0.3.0",
+      "license": "Apache-2.0",
+      "supplements": []
+    },
+    {
+      "name": "@atlaskit/platform-feature-flags",
+      "version": "2.2.2",
+      "license": "Apache-2.0",
+      "supplements": []
+    },
+    {
+      "name": "@statsig/client-core",
+      "version": "3.30.2",
+      "license": "ISC",
+      "supplements": []
+    },
+    {
+      "name": "boolbase",
+      "version": "1.0.0",
+      "license": "ISC",
+      "supplements": []
+    },
+    {
+      "name": "boolbase",
+      "version": "1.0.0",
+      "license": "ISC",
+      "supplements": []
+    },
+    {
+      "name": "css-color-names",
+      "version": "0.0.4",
+      "license": "MIT",
+      "supplements": []
+    },
+    {
+      "name": "headers-utils",
+      "version": "3.0.2",
+      "license": "MIT",
+      "supplements": []
+    },
+    {
+      "name": "iframe-resizer",
+      "version": "4.4.5",
+      "license": "MIT",
+      "supplements": [
+        "licenses/runtime/iframe-resizer-4.4.5-MIT-supplement.txt"
+      ]
+    }
+  ],
+  "assembledSupplements": [
+    {
+      "package": "iframe-resizer@4.4.5",
+      "declaredLicense": "MIT",
+      "notice": "licenses/runtime/iframe-resizer-4.4.5-MIT-supplement.txt",
+      "publisherEvidence": [
+        "licenses/runtime/iframe-resizer-4.4.5-README.md",
+        "licenses/runtime/iframe-resizer-4.4.5-package.json"
+      ],
+      "template": "licenses/templates/SPDX-MIT.txt",
+      "templateSha256": "b05785f9f18e6716bab63424b11454513b9943a222595b70411009202fc592b5",
+      "basis": "Publisher package license field and README copyright, with standard SPDX MIT text. Assembled notice; not an upstream LICENSE file.",
+      "sources": [
+        "https://raw.githubusercontent.com/davidjbradshaw/iframe-resizer/v4.4.5/package.json",
+        "https://raw.githubusercontent.com/davidjbradshaw/iframe-resizer/v4.4.5/README.md",
+        "https://spdx.org/licenses/MIT.html",
+        "https://docs.npmjs.com/cli/v11/configuring-npm/package-json/#license"
+      ]
+    }
+  ],
+  "bundledNoticeCoverage": [
+    {
+      "build": "local-frontend",
+      "evidence": "dist/build-scope.json",
+      "packages": [
+        {
+          "name": "@noble/hashes",
+          "versions": [
+            "2.4.0"
+          ],
+          "notices": [
+            "licenses/runtime/_noble_hashes-2.4.0-LICENSE"
+          ]
+        },
+        {
+          "name": "lucide-react",
+          "versions": [
+            "0.468.0"
+          ],
+          "notices": [
+            "licenses/runtime/lucide-react-0.468.0-LICENSE"
+          ]
+        },
+        {
+          "name": "react",
+          "versions": [
+            "18.3.1",
+            "19.3.1"
+          ],
+          "notices": [
+            "licenses/runtime/react-18.3.1-LICENSE",
+            "licenses/runtime/react-19.3.1-LICENSE"
+          ]
+        },
+        {
+          "name": "react-dom",
+          "versions": [
+            "19.3.1"
+          ],
+          "notices": [
+            "licenses/runtime/react-dom-19.3.1-LICENSE"
+          ]
+        },
+        {
+          "name": "scheduler",
+          "versions": [
+            "0.23.2",
+            "0.28.0"
+          ],
+          "notices": [
+            "licenses/runtime/scheduler-0.23.2-LICENSE",
+            "licenses/runtime/scheduler-0.28.0-LICENSE"
+          ]
+        },
+        {
+          "name": "zod",
+          "versions": [
+            "4.6.7"
+          ],
+          "notices": [
+            "licenses/runtime/zod-4.6.7-LICENSE"
+          ]
+        }
+      ]
+    },
+    {
+      "build": "forge-frontend",
+      "evidence": "integration/forge/ui-dist/build-scope.json",
+      "packages": [
+        {
+          "name": "@forge/bridge",
+          "versions": [
+            "7.4.0"
+          ],
+          "notices": [
+            "licenses/runtime/_forge_bridge-7.4.0-LICENSE.txt"
+          ]
+        },
+        {
+          "name": "@forge/egress",
+          "versions": [
+            "3.0.1"
+          ],
+          "notices": [
+            "licenses/runtime/_forge_egress-3.0.1-LICENSE.txt"
+          ]
+        },
+        {
+          "name": "@forge/i18n",
+          "versions": [
+            "1.0.2"
+          ],
+          "notices": [
+            "licenses/runtime/_forge_i18n-1.0.2-LICENSE.txt"
+          ]
+        },
+        {
+          "name": "@noble/hashes",
+          "versions": [
+            "2.4.0"
+          ],
+          "notices": [
+            "licenses/runtime/_noble_hashes-2.4.0-LICENSE"
+          ]
+        },
+        {
+          "name": "iframe-resizer",
+          "versions": [
+            "4.4.5"
+          ],
+          "notices": [
+            "licenses/runtime/iframe-resizer-4.4.5-MIT-supplement.txt"
+          ]
+        },
+        {
+          "name": "lodash",
+          "versions": [
+            "4.18.1"
+          ],
+          "notices": [
+            "licenses/runtime/lodash-4.18.1-LICENSE"
+          ]
+        },
+        {
+          "name": "lucide-react",
+          "versions": [
+            "0.468.0"
+          ],
+          "notices": [
+            "licenses/runtime/lucide-react-0.468.0-LICENSE"
+          ]
+        },
+        {
+          "name": "react",
+          "versions": [
+            "18.3.1",
+            "19.3.1"
+          ],
+          "notices": [
+            "licenses/runtime/react-18.3.1-LICENSE",
+            "licenses/runtime/react-19.3.1-LICENSE"
+          ]
+        },
+        {
+          "name": "react-dom",
+          "versions": [
+            "19.3.1"
+          ],
+          "notices": [
+            "licenses/runtime/react-dom-19.3.1-LICENSE"
+          ]
+        },
+        {
+          "name": "scheduler",
+          "versions": [
+            "0.23.2",
+            "0.28.0"
+          ],
+          "notices": [
+            "licenses/runtime/scheduler-0.23.2-LICENSE",
+            "licenses/runtime/scheduler-0.28.0-LICENSE"
+          ]
+        },
+        {
+          "name": "tslib",
+          "versions": [
+            "2.9.1"
+          ],
+          "notices": [
+            "licenses/runtime/tslib-2.9.1-LICENSE.txt"
+          ]
+        },
+        {
+          "name": "zod",
+          "versions": [
+            "4.6.7"
+          ],
+          "notices": [
+            "licenses/runtime/zod-4.6.7-LICENSE"
+          ]
+        }
+      ]
+    },
+    {
+      "build": "backend-library",
+      "evidence": "integration/forge/dist/build.json",
+      "packages": [
+        {
+          "name": "@noble/hashes",
+          "versions": [
+            "2.4.0"
+          ],
+          "notices": [
+            "licenses/runtime/_noble_hashes-2.4.0-LICENSE"
+          ]
+        },
+        {
+          "name": "zod",
+          "versions": [
+            "4.6.7"
+          ],
+          "notices": [
+            "licenses/runtime/zod-4.6.7-LICENSE"
+          ]
+        }
+      ]
+    }
+  ],
+  "noticeFileSha256": {
+    "licenses/runtime/_atlaskit_adf-schema-56.7.3-LICENSE": "10c2833305d17f4bd40203cdfc8125c36d58bd1cb5fb51fd1b3f62b59029b4e8",
+    "licenses/runtime/_atlaskit_atlassian-context-1.2.0-LICENSE.md": "29b4010b831e036f22945aaabbfbcb9ec0542088bd9cdbffbc29c5a58e603aa5",
+    "licenses/runtime/_atlaskit_atlassian-context-2.0.0-LICENSE.md": "29b4010b831e036f22945aaabbfbcb9ec0542088bd9cdbffbc29c5a58e603aa5",
+    "licenses/runtime/_atlaskit_browser-apis-1.2.0-LICENSE.md": "29b4010b831e036f22945aaabbfbcb9ec0542088bd9cdbffbc29c5a58e603aa5",
+    "licenses/runtime/_atlaskit_ds-lib-2.7.0-LICENSE": "3f397d5c26b4a8f3f808b41ad37ed3cdbb9f3862242e97a5b2a439da5d4b6e63",
+    "licenses/runtime/_atlaskit_editor-prosemirror-8.0.3-LICENSE.md": "29b4010b831e036f22945aaabbfbcb9ec0542088bd9cdbffbc29c5a58e603aa5",
+    "licenses/runtime/_atlaskit_editor-prosemirror-9.0.1-LICENSE.md": "29b4010b831e036f22945aaabbfbcb9ec0542088bd9cdbffbc29c5a58e603aa5",
+    "licenses/runtime/_atlaskit_feature-gate-js-client-6.0.2-LICENSE.md": "29b4010b831e036f22945aaabbfbcb9ec0542088bd9cdbffbc29c5a58e603aa5",
+    "licenses/runtime/_atlaskit_feature-gate-js-client-8.0.2-LICENSE.md": "29b4010b831e036f22945aaabbfbcb9ec0542088bd9cdbffbc29c5a58e603aa5",
+    "licenses/runtime/_atlaskit_flag-client-1.2.2-LICENSE.md": "e8a70b7b1d4380537f5b5b69c21132e1829a476a6e744f072fbf1ae487b3d13b",
+    "licenses/runtime/_atlaskit_interaction-context-4.2.0-LICENSE.md": "c430b34eed4803d6fc5961a2727e5028717e0ef16b606651ab13794aa5712a5f",
+    "licenses/runtime/_atlaskit_react-compiler-gating-0.2.7-LICENSE": "643f61df0831b63f9d703b1d8c48886fc03b3c6a3adf4b4f7d26c879588652c5",
+    "licenses/runtime/_atlaskit_react-ufo-7.13.0-LICENSE.md": "c430b34eed4803d6fc5961a2727e5028717e0ef16b606651ab13794aa5712a5f",
+    "licenses/runtime/_atlaskit_tmp-editor-statsig-147.1.0-LICENSE.md": "29b4010b831e036f22945aaabbfbcb9ec0542088bd9cdbffbc29c5a58e603aa5",
+    "licenses/runtime/_atlaskit_tokens-1.61.0-LICENSE": "10c2833305d17f4bd40203cdfc8125c36d58bd1cb5fb51fd1b3f62b59029b4e8",
+    "licenses/runtime/_babel_code-frame-7.29.7-LICENSE": "117da2af0d4ce0fe1c8e19b5cff9dcd806adf973d328d27b11d4448c4ff24f76",
+    "licenses/runtime/_babel_generator-7.29.16-LICENSE": "117da2af0d4ce0fe1c8e19b5cff9dcd806adf973d328d27b11d4448c4ff24f76",
+    "licenses/runtime/_babel_helper-globals-7.29.7-LICENSE": "117da2af0d4ce0fe1c8e19b5cff9dcd806adf973d328d27b11d4448c4ff24f76",
+    "licenses/runtime/_babel_helper-string-parser-7.29.15-LICENSE": "117da2af0d4ce0fe1c8e19b5cff9dcd806adf973d328d27b11d4448c4ff24f76",
+    "licenses/runtime/_babel_helper-validator-identifier-7.29.7-LICENSE": "117da2af0d4ce0fe1c8e19b5cff9dcd806adf973d328d27b11d4448c4ff24f76",
+    "licenses/runtime/_babel_parser-7.29.15-LICENSE": "2e97627cb278aa7556fb9e8817368302301a595b6c7582512b8d74c57b773652",
+    "licenses/runtime/_babel_runtime-7.29.16-LICENSE": "117da2af0d4ce0fe1c8e19b5cff9dcd806adf973d328d27b11d4448c4ff24f76",
+    "licenses/runtime/_babel_template-7.29.7-LICENSE": "117da2af0d4ce0fe1c8e19b5cff9dcd806adf973d328d27b11d4448c4ff24f76",
+    "licenses/runtime/_babel_traverse-7.29.16-LICENSE": "117da2af0d4ce0fe1c8e19b5cff9dcd806adf973d328d27b11d4448c4ff24f76",
+    "licenses/runtime/_babel_types-7.29.15-LICENSE": "117da2af0d4ce0fe1c8e19b5cff9dcd806adf973d328d27b11d4448c4ff24f76",
+    "licenses/runtime/_forge_api-8.5.1-LICENSE.txt": "5463fef345f847963829016368639406059bd5a16a58582594dc1a8bf16582da",
+    "licenses/runtime/_forge_auth-1.0.0-LICENSE.txt": "5463fef345f847963829016368639406059bd5a16a58582594dc1a8bf16582da",
+    "licenses/runtime/_forge_bridge-7.4.0-LICENSE.txt": "5463fef345f847963829016368639406059bd5a16a58582594dc1a8bf16582da",
+    "licenses/runtime/_forge_egress-3.0.1-LICENSE.txt": "5463fef345f847963829016368639406059bd5a16a58582594dc1a8bf16582da",
+    "licenses/runtime/_forge_i18n-1.0.2-LICENSE.txt": "5463fef345f847963829016368639406059bd5a16a58582594dc1a8bf16582da",
+    "licenses/runtime/_forge_kvs-2.1.3-LICENSE.txt": "5463fef345f847963829016368639406059bd5a16a58582594dc1a8bf16582da",
+    "licenses/runtime/_forge_manifest-13.9.1-LICENSE.txt": "5463fef345f847963829016368639406059bd5a16a58582594dc1a8bf16582da",
+    "licenses/runtime/_forge_resolver-2.0.2-LICENSE.txt": "5463fef345f847963829016368639406059bd5a16a58582594dc1a8bf16582da",
+    "licenses/runtime/_forge_util-4.1.0-LICENSE.txt": "5463fef345f847963829016368639406059bd5a16a58582594dc1a8bf16582da",
+    "licenses/runtime/_jridgewell_gen-mapping-0.3.13-LICENSE": "769d154fbde32a915af110b1123650bc79f4cbe675acc66e005265bf069c6c6c",
+    "licenses/runtime/_jridgewell_resolve-uri-3.1.3-LICENSE": "b8778b155bfde5a28b023a558753c0fa058a52bb9de35c343c250be1bbcdedab",
+    "licenses/runtime/_jridgewell_sourcemap-codec-1.6.0-LICENSE": "769d154fbde32a915af110b1123650bc79f4cbe675acc66e005265bf069c6c6c",
+    "licenses/runtime/_jridgewell_trace-mapping-0.3.31-LICENSE": "769d154fbde32a915af110b1123650bc79f4cbe675acc66e005265bf069c6c6c",
+    "licenses/runtime/_noble_hashes-2.4.0-LICENSE": "4f221aee6e072336700c408c68ab3b96a3fc09f6aebe6f48f1bd99e5ef13faec",
+    "licenses/runtime/_opentelemetry_api-1.10.0-LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "licenses/runtime/_sentry-internal_tracing-7.106.0-LICENSE": "2f22d1019a31790dc1272db93532339242e2fbf475c949bc4ad6864132a73b8c",
+    "licenses/runtime/_sentry_core-7.106.0-LICENSE": "5923d68bab743f88511b2f1efe7087ac8d748f36e6d5aea8ab5265e8e6a6c7c7",
+    "licenses/runtime/_sentry_node-7.106.0-LICENSE": "5923d68bab743f88511b2f1efe7087ac8d748f36e6d5aea8ab5265e8e6a6c7c7",
+    "licenses/runtime/_sentry_types-7.106.0-LICENSE": "5923d68bab743f88511b2f1efe7087ac8d748f36e6d5aea8ab5265e8e6a6c7c7",
+    "licenses/runtime/_sentry_utils-7.106.0-LICENSE": "5923d68bab743f88511b2f1efe7087ac8d748f36e6d5aea8ab5265e8e6a6c7c7",
+    "licenses/runtime/_statsig_js-client-3.30.2-LICENSE": "27cc00620b2a268e83c28709e19c28228d32cda69f4d7c62ffb09d4ed3822075",
+    "licenses/runtime/_types_history-4.7.11-LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+    "licenses/runtime/_types_iframe-resizer-3.5.13-LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+    "licenses/runtime/_types_linkify-it-5.0.0-LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+    "licenses/runtime/_types_markdown-it-14.2.0-LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+    "licenses/runtime/_types_mdurl-2.0.0-LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+    "licenses/runtime/_types_react-19.3.3-LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+    "licenses/runtime/ajv-8.20.0-LICENSE": "a05350a88e318e4f5f2c2a1ff1e2e88daa4dd38e6e78b71cccae422bdc762cc3",
+    "licenses/runtime/ajv-formats-2.1.1-LICENSE": "9df3bb69929a3b650ed73b3bfa1756725aaff0ac296461605753547004eafeaf",
+    "licenses/runtime/argparse-2.0.1-LICENSE": "de4d1f2d2ad5ad0cfd1657a106476b31cb5db5ef9d1ff842b237c0c81f0c8a23",
+    "licenses/runtime/balanced-match-4.0.4-LICENSE.md": "d408f38ffa3355c5faec517153295338892eb0f1ea43f57874bb23c6075979b5",
+    "licenses/runtime/bind-event-listener-3.0.0-LICENSE": "490dd02ac5260e46dbb271415ab79572be0e337b0db44d907562279dcfd0e54e",
+    "licenses/runtime/bowser-ultralight-1.0.6-LICENSE": "dfde54fedc270c2a305d9a9f993d93f706d34624455a2fd2d2a05ca34d8ae8c3",
+    "licenses/runtime/brace-expansion-5.1.2-LICENSE": "9c63a23124d68cd30cd316a94a1a0bca34f032786df6df69fc4b5f136bac8d2e",
+    "licenses/runtime/cheerio-1.2.0-LICENSE": "61c1e21d3a8ff20f9b69abe15104a75584688080febc22f60a4cbf3854becf4e",
+    "licenses/runtime/cheerio-select-2.1.0-LICENSE": "cb992345949ccd6e8394b2cd6c465f7b897c864f845937dbf64e8997f389e164",
+    "licenses/runtime/css-select-5.2.2-LICENSE": "cb992345949ccd6e8394b2cd6c465f7b897c864f845937dbf64e8997f389e164",
+    "licenses/runtime/css-what-6.2.2-LICENSE": "cb992345949ccd6e8394b2cd6c465f7b897c864f845937dbf64e8997f389e164",
+    "licenses/runtime/csstype-3.2.4-LICENSE": "11d55bd4541c75ee7879547ac49089c489163dae49551389713c3d026cab383e",
+    "licenses/runtime/debug-4.4.3-LICENSE": "3a61c6c96caf5c1d9b623fb9b04c822b783dfcb78aa7e49c76a3f643e6ed7f95",
+    "licenses/runtime/dom-serializer-2.0.0-LICENSE": "94cfe87de9b178e8fee313a19178e625129e2ce559db32e772e7bd95114ee6ff",
+    "licenses/runtime/domelementtype-2.3.0-LICENSE": "cb992345949ccd6e8394b2cd6c465f7b897c864f845937dbf64e8997f389e164",
+    "licenses/runtime/domhandler-5.0.3-LICENSE": "cb992345949ccd6e8394b2cd6c465f7b897c864f845937dbf64e8997f389e164",
+    "licenses/runtime/domutils-3.2.2-LICENSE": "cb992345949ccd6e8394b2cd6c465f7b897c864f845937dbf64e8997f389e164",
+    "licenses/runtime/encoding-sniffer-0.2.1-LICENSE": "14ea882b80407e75e92b36d6f3b5e70d38427502747717ac1842f9b3e8d7302e",
+    "licenses/runtime/entities-4.5.0-LICENSE": "cb992345949ccd6e8394b2cd6c465f7b897c864f845937dbf64e8997f389e164",
+    "licenses/runtime/entities-6.0.1-LICENSE": "cb992345949ccd6e8394b2cd6c465f7b897c864f845937dbf64e8997f389e164",
+    "licenses/runtime/entities-7.0.1-LICENSE": "cb992345949ccd6e8394b2cd6c465f7b897c864f845937dbf64e8997f389e164",
+    "licenses/runtime/eventemitter3-4.0.7-LICENSE": "3aecc12b1cb28832b5f65ab64291de96568c3f236a74d646281b4491f7bcadbf",
+    "licenses/runtime/fast-deep-equal-3.1.3-LICENSE": "7bf9b2de73a6b356761c948d0e9eeb4be6c1270bd04c79cd489c1e400ffdfc1a",
+    "licenses/runtime/fast-uri-3.1.9-LICENSE": "b010b0dfdfdb23d7396e03b82cd4621fc9bb8f95d6b0aea70b9c24e12074c786",
+    "licenses/runtime/glob-13.0.7-LICENSE.md": "a49c9ba464796f65b59fca3f1e6ca40912df1e859f575383223f7ec6c5baae09",
+    "licenses/runtime/hash-wasm-4.13.0-LICENSE": "c14dea172f72f2714284a0ac2ab1b00b5352a01409d58255a46227ffc541debd",
+    "licenses/runtime/htmlparser2-10.1.0-LICENSE": "204cfa747341660e4da64cd23e8c876c6b20279d247f48564993d3fc4a2eab47",
+    "licenses/runtime/iconv-lite-0.6.3-LICENSE": "ac779f7314c74f232ef847ea86e714abe25cf6eeb5cc97b69451b74e2af6492d",
+    "licenses/runtime/iframe-resizer-4.4.5-MIT-supplement.txt": "bdaad307da550be34f24ba8ad23b28fbab7ae0e27a06c4769d2b1d1236d6eaf3",
+    "licenses/runtime/js-tokens-4.0.0-LICENSE": "2213d91c606205c71eb051a199478cdc2adde945893404d7f1421436dd6d5cc1",
+    "licenses/runtime/jsesc-3.1.0-LICENSE-MIT.txt": "483acb265f182907d1caf6cff9c16c96f31325ed23792832cc5d8b12d5f88c8a",
+    "licenses/runtime/json-schema-traverse-1.0.0-LICENSE": "7bf9b2de73a6b356761c948d0e9eeb4be6c1270bd04c79cd489c1e400ffdfc1a",
+    "licenses/runtime/linkify-it-5.0.2-LICENSE": "95e3f7f0e81e9b4940cdfaa1956aaff5e4dfd2fb1565041e7c78eb9a606f23e3",
+    "licenses/runtime/lodash-4.18.1-LICENSE": "f71e8ed126b46346494aad5486874cd8f0aafe95092ed67d2e3cb6110f939abc",
+    "licenses/runtime/loose-envify-1.4.0-LICENSE": "4eb7543b08d955a6d23fcc224601d43ff566e775be918805e26210d7f6eb4893",
+    "licenses/runtime/lru-cache-11.5.4-LICENSE.md": "8a1af140fdfbf5afd3df27f7e662f989c5b963a300020dfafce42033cae9e004",
+    "licenses/runtime/lucide-react-0.468.0-LICENSE": "1e7290b35280a048667bbf0ebabac1c7fd52a75300e8b2946ac165715997f2bc",
+    "licenses/runtime/markdown-it-14.3.3-LICENSE": "792c48c5a849a15fdf9e37e8bcf9e6d1dd13b32b46c642a748a0a46a9919d473",
+    "licenses/runtime/mdurl-2.1.0-LICENSE": "6b6a356c4337e2446841f30f3cdf7e7023af8c5260b5e347c0f987b9f6aa2644",
+    "licenses/runtime/memoize-one-6.0.0-LICENSE": "b1c501095de70182748cb8e8d97ac5577701a4ef3b755ba30d59fd87b24bdb0f",
+    "licenses/runtime/mime-db-1.52.0-LICENSE": "cc1dfd4dafa27271e8212cd3b274eeb3f262e40a6fdab36ddc3f9696f706f58b",
+    "licenses/runtime/mime-types-2.1.35-LICENSE": "71f83c4c0621102a56d9853812777b85751bce7e9726f686f5b056c1f8a4b0e6",
+    "licenses/runtime/minimatch-10.2.6-LICENSE.md": "2c7c5d22ed5a8ee968c64757710979afcd77438c48b4a265b94e615babd8a901",
+    "licenses/runtime/minipass-7.1.3-LICENSE.md": "8a1af140fdfbf5afd3df27f7e662f989c5b963a300020dfafce42033cae9e004",
+    "licenses/runtime/ms-2.1.3-license.md": "1662fae9b5314d11cf51284e2dcd1f006a354f7343f08712a730fcff9a359801",
+    "licenses/runtime/nth-check-2.1.1-LICENSE": "cb992345949ccd6e8394b2cd6c465f7b897c864f845937dbf64e8997f389e164",
+    "licenses/runtime/orderedmap-2.1.1-LICENSE": "869c30f368eb08735e779027b9f4bc9fea2f39624351856aebe42741f0bc0884",
+    "licenses/runtime/parse5-7.3.0-LICENSE": "8c535800331e1e4439835555b3f9edc7fe9dee2fab0d8bbbd5a982e8b8343d4d",
+    "licenses/runtime/parse5-htmlparser2-tree-adapter-7.1.0-LICENSE": "8c535800331e1e4439835555b3f9edc7fe9dee2fab0d8bbbd5a982e8b8343d4d",
+    "licenses/runtime/parse5-parser-stream-7.1.2-LICENSE": "8c535800331e1e4439835555b3f9edc7fe9dee2fab0d8bbbd5a982e8b8343d4d",
+    "licenses/runtime/path-scurry-2.0.2-LICENSE.md": "8a1af140fdfbf5afd3df27f7e662f989c5b963a300020dfafce42033cae9e004",
+    "licenses/runtime/picocolors-1.1.1-LICENSE": "6582629e2979466878f6014313dcc2f3756c9616148682227ce3063dde310750",
+    "licenses/runtime/prosemirror-commands-1.7.1-LICENSE": "ef0b452ced6304db2ce78ca66de1fc7b97bab05bc1750c95df359ed3fe1d65c8",
+    "licenses/runtime/prosemirror-dropcursor-1.8.2-LICENSE": "ef0b452ced6304db2ce78ca66de1fc7b97bab05bc1750c95df359ed3fe1d65c8",
+    "licenses/runtime/prosemirror-history-1.5.0-LICENSE": "ef0b452ced6304db2ce78ca66de1fc7b97bab05bc1750c95df359ed3fe1d65c8",
+    "licenses/runtime/prosemirror-keymap-1.2.3-LICENSE": "ef0b452ced6304db2ce78ca66de1fc7b97bab05bc1750c95df359ed3fe1d65c8",
+    "licenses/runtime/prosemirror-markdown-1.13.2-LICENSE": "ef0b452ced6304db2ce78ca66de1fc7b97bab05bc1750c95df359ed3fe1d65c8",
+    "licenses/runtime/prosemirror-model-1.25.4-LICENSE": "ef0b452ced6304db2ce78ca66de1fc7b97bab05bc1750c95df359ed3fe1d65c8",
+    "licenses/runtime/prosemirror-state-1.4.4-LICENSE": "ef0b452ced6304db2ce78ca66de1fc7b97bab05bc1750c95df359ed3fe1d65c8",
+    "licenses/runtime/prosemirror-transform-1.10.5-LICENSE": "ef0b452ced6304db2ce78ca66de1fc7b97bab05bc1750c95df359ed3fe1d65c8",
+    "licenses/runtime/prosemirror-utils-1.2.2-LICENSE": "822c00d3553f37e363d8cbcc801886782b32508ef7988ea68d2f1630cf27060e",
+    "licenses/runtime/prosemirror-view-1.41.5-LICENSE": "ef0b452ced6304db2ce78ca66de1fc7b97bab05bc1750c95df359ed3fe1d65c8",
+    "licenses/runtime/punycode.js-2.3.1-LICENSE-MIT.txt": "483acb265f182907d1caf6cff9c16c96f31325ed23792832cc5d8b12d5f88c8a",
+    "licenses/runtime/react-18.3.1-LICENSE": "52412d7bc7ce4157ea628bbaacb8829e0a9cb3c58f57f99176126bc8cf2bfc85",
+    "licenses/runtime/react-19.3.1-LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+    "licenses/runtime/react-dom-19.3.1-LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+    "licenses/runtime/react-uid-2.4.0-LICENSE": "d531747135742dc0f041b8311a7d320a93e0f653c3e5a328640b03f587ae5e63",
+    "licenses/runtime/require-from-string-2.0.2-license": "6ee0feb1f6ef996ff5a68600f8cf98909cf412d39ef3cdceaefd87d636fa1b7f",
+    "licenses/runtime/rope-sequence-1.3.4-LICENSE": "530424aebdd0e73f53238d1f89df250057bc8d8ce090cf5954197fadce5bf226",
+    "licenses/runtime/safer-buffer-2.1.2-LICENSE": "4bc935e71be198c67ddf3c2b5fddb195f6edc182bfc155a96a6db61b44b494b9",
+    "licenses/runtime/scheduler-0.23.2-LICENSE": "52412d7bc7ce4157ea628bbaacb8829e0a9cb3c58f57f99176126bc8cf2bfc85",
+    "licenses/runtime/scheduler-0.28.0-LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+    "licenses/runtime/tslib-2.9.1-LICENSE.txt": "210b19e543130388c68654b7497e967119ce17145f66ab7d85688fbd70f08751",
+    "licenses/runtime/typescript-5.9.3-LICENSE.txt": "a7d00bfd54525bc694b6e32f64c7ebcf5e6b7ae3657be5cc12767bce74654a47",
+    "licenses/runtime/uc.micro-2.1.0-LICENSE.txt": "483acb265f182907d1caf6cff9c16c96f31325ed23792832cc5d8b12d5f88c8a",
+    "licenses/runtime/undici-7.30.2-LICENSE": "a6db8096b2707bc0102d256917d4d33f298ba36d8c3f25de067a2b5bb379db27",
+    "licenses/runtime/uuid-11.1.1-LICENSE.md": "beaa6b04fb82e41dd2ad679e19e27953afb5999b1abbb455b6564e78ebfeb332",
+    "licenses/runtime/w3c-keyname-2.2.8-LICENSE": "869c30f368eb08735e779027b9f4bc9fea2f39624351856aebe42741f0bc0884",
+    "licenses/runtime/whatwg-encoding-3.1.1-LICENSE.txt": "528eec83cb836a0adda9f8fc3d6a2a70a710d6cc0be9a155f92212c8df28acfa",
+    "licenses/runtime/whatwg-mimetype-4.0.0-LICENSE.txt": "528eec83cb836a0adda9f8fc3d6a2a70a710d6cc0be9a155f92212c8df28acfa",
+    "licenses/runtime/yaml-2.9.1-LICENSE": "5bba27375d93e9119f76c1015f7672cf9ad5f70952296e0842fb2243d6376869",
+    "licenses/runtime/zod-4.6.7-LICENSE": "3f1189b28e3866e0d979968d466b78f813f76827cfdca1fbb124cc0a5c8841f8"
+  }
+}
