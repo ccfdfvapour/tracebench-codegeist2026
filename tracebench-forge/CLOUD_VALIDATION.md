@@ -61,3 +61,9 @@ Production version **2.0.0** was deployed from the same source as development2.3
 The production issue panel (without Jira's development badge) could not retrieve the blocked fingerprint initially saved only in development. It then saved that fingerprint in production and loaded it successfully with complete recomputation/integrity verification. This is an observed development/production storage separation on one site, not a separate-customer-site isolation test. Production Rovo remains to be separately checked; development Rovo passed as documented above.
 
 Distribution is still Not sharing while the public support/privacy fields and judge installation link are prepared. Production installation by the app owner is not yet validation of the shareable judge link.
+
+## Shareable installation entry — December 3, 2026 UTC+8
+
+Distribution is now **Sharing with anyone**, with **Jira** as the selected product. The public support Issues and privacy notice are hosted in the user-selected ccfdfvapour/tracebench-codegeist2026 repository. The personal-data declaration is Yes because complete user-supplied manifests can contain free-text content; this does not mean the app stores Atlassian account profiles.
+
+The generated signed distribution URL opens the official TraceBench page with the expected two scopes and the correct support/privacy links. Get app opens the administrator site selector. That dialog was cancelled after inspection because production is already installed on the test site. The exact link is in `../codegeist-tracebench/submission/INSTALLATION.md`. Independent final installation by a second account/site is still pending.

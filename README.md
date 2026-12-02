@@ -14,7 +14,7 @@ TraceBench is an Atlassian Forge app for research and machine-learning teams. A 
 
 Development2.3.0 and production2.0.0 are deployed. Production Jira Save/Load and environment isolation have been observed on the dedicated test site. Development acceptance also covers scenario switching, custom import, duplicate-save preservation and real Rovo explanations of both blocked and Iris packets. See [cloud verification](tracebench-forge/CLOUD_VALIDATION.md) for precise scope. Separate-user and separate-site checks remain pending.
 
-**Judge installation link and public video are being prepared.** This is not yet a submitted Codegeist entry. No award, customer adoption, time savings or revenue is claimed.
+[**Install TraceBench for Jira**](INSTALLATION.md). The official installation page and administrator site selector have been verified. A separate judge-site installation and the public demo video are still pending. This is not yet a submitted Codegeist entry. No award, customer adoption, time savings or revenue is claimed.
 
 ## Build and reproduce
 

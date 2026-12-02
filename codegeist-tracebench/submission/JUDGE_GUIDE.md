@@ -1,6 +1,6 @@
 # TraceBench judge walkthrough
 
-Distribution status: the development app is verified. The shareable production installation link will be added after distribution is enabled and tested. This document is ready for the final link, but is not evidence that judge installation already works.
+Install from the [official TraceBench installation link](https://github.com/ccfdfvapour/tracebench-codegeist2026/blob/main/INSTALLATION.md). Distribution is enabled for Jira. The official installation page and administrator site selector have been verified; the owner also verified production Save/Load on the demo site. Installation by a different judge account/site remains to be independently tested.
 
 ## Setup
 
