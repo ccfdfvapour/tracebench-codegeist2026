@@ -31,7 +31,7 @@ Version **2.1.0** was then deployed and accepted in a fresh Jira page: switching
 
 Rovo discovers the TraceBench agent and invokes the configured action, but the first query returned500. Forge logs at2026-12-02T14:38:52Z show strict schema rejection of platform-added payload keys `orgId` and `contextToken`. Neither value was logged or inspected. The compatibility fix accepts and discards these fields without using them for identity, storage routing or output. All24SDKtests and the integration type-check pass at22:40UTC+8. The rebuilt backend SHA-256 is `7e529b8e7aeb6433bc21ba903bc43bb1990fad5756e5140672df6eb287445745`. Deployment and repeat Rovo acceptance follow.
 
-## Remaining acceptance
+## Remaining acceptance at the initial deployment
 
 - Separate-user permission denial and cross-installation isolation (local tests exist; not yet tested with another actual user/site).
 - Judge installation link, competition registration and public English demo video.
@@ -67,3 +67,14 @@ Distribution is still Not sharing while the public support/privacy fields and ju
 Distribution is now **Sharing with anyone**, with **Jira** as the selected product. The public support Issues and privacy notice are hosted in the user-selected ccfdfvapour/tracebench-codegeist2026 repository. The personal-data declaration is Yes because complete user-supplied manifests can contain free-text content; this does not mean the app stores Atlassian account profiles.
 
 The generated signed distribution URL opens the official TraceBench page with the expected two scopes and the correct support/privacy links. Get app opens the administrator site selector. That dialog was cancelled after inspection because production is already installed on the test site. The exact link is in `../codegeist-tracebench/submission/INSTALLATION.md`. Independent final installation by a second account/site is still pending.
+
+## Production capture session — December 3, 00:18–00:45 UTC+8
+
+The production issue panel was exercised again in TRR-1. Actual JPEG captures and hash receipts are retained with the local delivery.
+
+- Hidden sample drift blocks the gain; the exact sample identity/order correction remains visible.
+- Matched synthetic rerun passes with gain0.0346 and interval[0.0336,0.0356]. Raising minAbsoluteGain to0.05 changes the outcome to More evidence needed and the fingerprint to61ea8f3b5db97f6fd6a9c8627f8de53e3600023fdee178f123e42276e5dfdba3.
+- Switching to Iris resets the example policy to0.01 and shows the expected gain0.2742 and interval[0.2555,0.2901]. Its default fingerprint was saved in production, retrieved with complete recomputation/integrity verification, and saved again with the existing-evidence-preserved receipt.
+- A fresh TraceBench Rovo chat retrieved the exact Iris fingerprint and correctly explained percentiles, seed-only uncertainty, declared training fields, the lower-bound policy and no release approval. Both development and production installs appear with the same agent name in this site's selector. The selected entry's environment was not independently identified; this query is evidence of working Rovo retrieval on this site, not a separate production-only acceptance claim.
+
+The video uses edited still captures of these actual UI states, with explicit disclosure and synthetic English narration. It is not continuous screen recording.

@@ -1,4 +1,4 @@
-# Devpost draft — verified development app; submission assets pending
+# Devpost draft — deployed app and public judge installation; video publication pending
 
 Proposed category: **Apps for Specialized Industries**, focused on research and ML development teams. Confirm the current category labels in the submission form. Rules: https://codegeist2026.devpost.com/rules. Resources: https://codegeist2026.devpost.com/resources.
 
@@ -22,11 +22,13 @@ For comparable paired runs, TraceBench reports the mean gain and a deterministic
 
 Reviewers can inspect records, import their own JSON, and export a decision packet that includes the complete inputs, checks, policy, content hashes and limitations. The local product includes both clearly labeled synthetic failure scenarios and a real, reproducible experiment on public UCI Iris data. The latter includes saved parameters for 16 models and all 720 predictions, with an independent replay verifier.
 
-## Atlassian experience — verified on a real development site
+## Atlassian experience — verified in a real Jira site
 
 TraceBench runs as a native Forge UI Kit panel inside a Jira work item. A reviewer can select an example or import manifests, inspect the comparability checks, and save the exact packet to Forge storage. Each save requires the current user's issue edit permission. Each retrieval rechecks read access and recomputes the complete packet before returning it. Repeated saves preserve the existing evidence. The workflow has been exercised on the real development site, including a blocked sample-drift packet and the reproducible Iris packet.
 
-The installed TraceBench Rovo agent retrieves a saved packet using the work item key and its full fingerprint. Its GET action exposes computed findings and explicit interpretation limits; it does not expose author notes or model display names. Real Rovo retrieval and explanation have been verified. The agent has no action for writing evidence, commenting, transitioning issues, or approving a release. Judge distribution and public video are still pending; development installation is not a submitted entry. No MCP bonus is claimed.
+The installed TraceBench Rovo agent retrieves a saved packet using the work item key and its full fingerprint. Its GET action exposes computed findings and explicit interpretation limits; it does not expose author notes or model display names. Real Rovo retrieval and explanation have been verified. The agent has no action for writing evidence, commenting, transitioning issues, or approving a release. Production distribution is enabled, and the official judge installation entry has been verified up to the administrator site selector. A second account/site has not yet completed installation. Public video and competition submission remain pending. No MCP bonus is claimed.
+
+Production version2.0.0 also passes live blocked-comparison, matched-comparison, policy-change, Iris, save, read/recompute and duplicate-preservation checks. Development version2.3.0 contains the same functional source. Rovo has been tested on this dedicated site; two identically named installed agents mean the latest video query alone does not independently identify its Forge environment.
 
 ## How it is built
 
@@ -50,13 +52,20 @@ The target users are research engineers, ML leads, and technical reviewers who h
 
 Recruit three reviewers to compare a normal issue description against a TraceBench packet for blinded failure scenarios. Measure correct defect identification and time to a review decision; report every condition and failure. Obtain permission before using any private work-item content. This study is planned, not completed.
 
+## Ready-to-use submission links
+
+- Public source: https://github.com/ccfdfvapour/tracebench-codegeist2026
+- Judge installation guide and official installation link: https://github.com/ccfdfvapour/tracebench-codegeist2026/blob/main/INSTALLATION.md
+- Testing instructions: https://github.com/ccfdfvapour/tracebench-codegeist2026/blob/main/codegeist-tracebench/submission/JUDGE_GUIDE.md
+- Privacy: https://github.com/ccfdfvapour/tracebench-codegeist2026/blob/main/PRIVACY.md
+- Support: https://github.com/ccfdfvapour/tracebench-codegeist2026/issues
+- Suggested bonus: Best Agents. The app has a working rovo:agent and read-only action. No Marketplace, MCP or Teamwork Graph bonus is asserted.
+
 ## Submission fields still requiring real values
 
 - Entrant's legal eligibility and adult status; team details from the actual account.
-- Forge app installation link and verified judge access.
 - Independent judge-site installation and access verification (the development site already works).
 - Public English YouTube demo of no more than five minutes.
-- Repository URL and any access required by the submission form.
-- Bonus selections supported by actual integration.
+- Actual account/team profile and final submission receipt.
 
 Development disclosure: AI-assisted with Codex. Do not label this work as TRAE-only or Kiro-only development.
