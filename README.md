@@ -16,7 +16,7 @@ Development2.3.0 and production2.0.0 are deployed. Production Jira Save/Load and
 
 [**Install TraceBench for Jira**](INSTALLATION.md) · [**Watch the four-minute demo**](https://www.youtube.com/watch?v=vWWvxmYoY-0) · [**Devpost project**](https://devpost.com/software/tracebench-4a9zle).
 
-The official installation page and administrator site selector have been verified, and the public video plays in a signed-out browser. The project is saved as a complete Devpost draft; final submission is pending. Separate judge-site installation remains to be independently tested. No award, customer adoption, time savings or revenue is claimed.
+The official installation page and administrator site selector have been verified, and the public video plays in a signed-out browser. The project is submitted to Codegeist 2026. Separate judge-site installation remains to be independently tested. No award, customer adoption, time savings or revenue is claimed.
 
 ## Build and reproduce
 

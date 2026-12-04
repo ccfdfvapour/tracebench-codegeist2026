@@ -26,7 +26,7 @@ Reviewers can inspect records, import their own JSON, and export a decision pack
 
 TraceBench runs as a native Forge UI Kit panel inside a Jira work item. A reviewer can select an example or import manifests, inspect the comparability checks, and save the exact packet to Forge storage. Each save requires the current user's issue edit permission. Each retrieval rechecks read access and recomputes the complete packet before returning it. Repeated saves preserve the existing evidence. The workflow has been exercised on the real development site, including a blocked sample-drift packet and the reproducible Iris packet.
 
-The installed TraceBench Rovo agent retrieves a saved packet using the work item key and its full fingerprint. Its GET action exposes computed findings and explicit interpretation limits; it does not expose author notes or model display names. Real Rovo retrieval and explanation have been verified. The agent has no action for writing evidence, commenting, transitioning issues, or approving a release. Production distribution is enabled, and the official judge installation entry has been verified up to the administrator site selector. A second account/site has not yet completed installation. The English demonstration is public; the project is saved as a complete Devpost draft; final submission is pending. No MCP bonus is claimed.
+The installed TraceBench Rovo agent retrieves a saved packet using the work item key and its full fingerprint. Its GET action exposes computed findings and explicit interpretation limits; it does not expose author notes or model display names. Real Rovo retrieval and explanation have been verified. The agent has no action for writing evidence, commenting, transitioning issues, or approving a release. Production distribution is enabled, and the official judge installation entry has been verified up to the administrator site selector. A second account/site has not yet completed installation. The English demonstration is public; the project is submitted to Codegeist 2026. No MCP bonus is claimed.
 
 Production version2.0.0 also passes live blocked-comparison, matched-comparison, policy-change, Iris, save, read/recompute and duplicate-preservation checks. Development version2.3.0 contains the same functional source. Rovo has been tested on this dedicated site; two identically named installed agents mean the latest video query alone does not independently identify its Forge environment.
 
@@ -64,7 +64,7 @@ Recruit three reviewers to compare a normal issue description against a TraceBen
 ## Submission status and remaining validation
 
 - [Public English demonstration](https://www.youtube.com/watch?v=vWWvxmYoY-0) — signed-out playback verified, four minutes.
-- [Devpost project](https://devpost.com/software/tracebench-4a9zle) — saved as a complete Devpost draft; final submission is pending.
+- [Devpost project](https://devpost.com/software/tracebench-4a9zle) — submitted to Codegeist 2026.
 - Personal eligibility declarations were confirmed by the entrant in the actual submission workflow.
 - Independent installation, permission denial and isolation checks with another user/site remain to be repeated live.
 - No award, placement or revenue is claimed.
