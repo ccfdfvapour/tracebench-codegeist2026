@@ -70,11 +70,21 @@ The generated signed distribution URL opens the official TraceBench page with th
 
 ## Production capture session — December 3, 00:18–00:45 UTC+8
 
-The production issue panel was exercised again in TRR-1. Actual JPEG captures and hash receipts are retained with the local delivery.
+The production issue panel was exercised again in TRR-1. Actual JPEG captures and hash receipts are preserved in `../codegeist-tracebench/artifacts/demo-frames/`.
 
 - Hidden sample drift blocks the gain; the exact sample identity/order correction remains visible.
 - Matched synthetic rerun passes with gain0.0346 and interval[0.0336,0.0356]. Raising minAbsoluteGain to0.05 changes the outcome to More evidence needed and the fingerprint to61ea8f3b5db97f6fd6a9c8627f8de53e3600023fdee178f123e42276e5dfdba3.
 - Switching to Iris resets the example policy to0.01 and shows the expected gain0.2742 and interval[0.2555,0.2901]. Its default fingerprint was saved in production, retrieved with complete recomputation/integrity verification, and saved again with the existing-evidence-preserved receipt.
 - A fresh TraceBench Rovo chat retrieved the exact Iris fingerprint and correctly explained percentiles, seed-only uncertainty, declared training fields, the lower-bound policy and no release approval. Both development and production installs appear with the same agent name in this site's selector. The selected entry's environment was not independently identified; this query is evidence of working Rovo retrieval on this site, not a separate production-only acceptance claim.
 
-The video uses edited still captures of these actual UI states, with explicit disclosure and synthetic English narration. It is not continuous screen recording.
+The video uses edited still captures of these actual UI states, with explicit disclosure and synthetic English narration. It is not continuous screen recording. The native desktop capture path was abandoned after a wrong-window screenshot; no unrelated window content is included in the demo captures.
+
+## Production Rovo and receipt visibility — December 4, 2026
+
+The production-only Iris packet `1c29c4098b5151d6b7ceab1fc7ec1c18fe710f7a094cef34fd2a1ff60f2b6437` uses `minAbsoluteGain: 0.02`. It was saved only through the production panel. The first same-name agent reported unavailable evidence; the second retrieved the exact changed policy, gain and interval and explained the seed-only uncertainty and human-audit limitations. This resolves the previous environment ambiguity on this site. The [detailed record](../codegeist-tracebench/submission/PRODUCTION_ROVO_VERIFICATION.md) identifies the original browser-tab video and its SHA-256.
+
+Actual recording exposed a usability problem: the cloud receipt appeared at the top, outside the visible region when using Save/Load farther down. The receipt now appears immediately below **Load and verify packet**. No resolver, scope, agent action or review calculation changed.
+
+Forge lint and the existing native state regression passed. Development **2.4.0** and production **2.1.0** were successfully deployed. A fresh authenticated production page then switched to Iris, saved the existing packet and loaded it. The UI showed the duplicate-preserved receipt and complete-recomputation/integrity receipt immediately beneath the controls; their position was visually checked.
+
+The new video uses actual browser-tab recording with edited timing, crops and holds, plus approved Andrew neural narration. The previous still-capture video remains separately preserved. Separate-user/site installation and permission checks, user research, awards and business impact remain unclaimed.

@@ -12,7 +12,7 @@ TraceBench is an Atlassian Forge app for research and machine-learning teams. A 
 4. Save a packet, load it by its full fingerprint, and inspect the integrity receipt. Repeated saves preserve existing evidence.
 5. In Rovo, select **TraceBench** and use the issue-key/fingerprint prompt displayed in the panel.
 
-Development2.3.0 and production2.0.0 are deployed. Production Jira Save/Load and environment isolation have been observed on the dedicated test site. Development acceptance also covers scenario switching, custom import, duplicate-save preservation and real Rovo explanations of both blocked and Iris packets. See [cloud verification](tracebench-forge/CLOUD_VALIDATION.md) for precise scope. Separate-user and separate-site checks remain pending.
+Development 2.4.0 and production 2.1.0 are deployed. Save/Load receipts now appear beside their controls. Production Save/Load, duplicate preservation, and Rovo retrieval of a production-only fingerprint have been verified on the dedicated test site. Development acceptance also covers custom import and explanations of blocked and Iris packets. See [cloud verification](tracebench-forge/CLOUD_VALIDATION.md) and the [production Rovo check](codegeist-tracebench/submission/PRODUCTION_ROVO_VERIFICATION.md) for precise scope. Separate-user and separate-site checks remain pending.
 
 [**Install TraceBench for Jira**](INSTALLATION.md) · [**Watch the four-minute demo**](https://www.youtube.com/watch?v=vWWvxmYoY-0) · [**Devpost project**](https://devpost.com/software/tracebench-4a9zle).
 
@@ -43,17 +43,18 @@ cd codegeist-tracebench
 python benchmarks/iris/verify.py
 ```
 
-The replay verifies16saved model parameter sets and720predictions from a simple Iris feature ablation. It is a product integration experiment, not a new ML method or a claim of scientific novelty.
+The replay verifies 16 saved model parameter sets and 720 predictions from a simple Iris feature ablation. It is a product integration experiment, not a new ML method or a claim of scientific novelty.
 
 ## What the result means
 
-The engine checks declared dataset/split, ordered sample digest, evaluator/metric, checkpoint selection, training fields and paired seed coverage. A95% percentile interval uses5,000 deterministic resamples of paired seed differences. The interval lower bound must meet the policy's minimum gain. This quantifies seed variability, not population sampling uncertainty.
+The engine checks declared dataset/split, ordered sample digest, evaluator/metric, checkpoint selection, training fields and paired seed coverage. A 95% percentile interval uses 5,000 deterministic resamples of paired seed differences. The interval lower bound must meet the policy's minimum gain. This quantifies seed variability, not population sampling uncertainty.
 
 Matching metadata does not establish artifact authenticity, equal compute, causal validity or independence. A policy pass is a human review aid, not release approval. Rovo explanations should be checked against the packet.
 
 ## Resources
 
 - [Judge walkthrough](codegeist-tracebench/submission/JUDGE_GUIDE.md)
+- [Independent reviewer exercise and observation form](codegeist-tracebench/submission/REVIEWER_EXERCISE.md)
 - [Four-minute native demo script](codegeist-tracebench/submission/NATIVE_DEMO_SCRIPT.md)
 - [Privacy notice](PRIVACY.md)
 - [Support for non-sensitive questions](https://github.com/ccfdfvapour/tracebench-codegeist2026/issues)

@@ -16,11 +16,11 @@ Click **Save evidence to this issue**. Copy the full decision fingerprint. Click
 
 ## Compare reproducible evidence
 
-Choose **2. Matched rerun** to see the synthetic comparison pass the default policy. Then choose **3. Reproducible Iris run**. Expected macro-F1 means are approximately0.6218 and0.8959, paired gain0.2742, and seed-bootstrap interval[0.2555,0.2901] across8seeds.
+Choose **2. Matched rerun** to see the synthetic comparison pass the default policy. Then choose **3. Reproducible Iris run**. Expected macro-F1 means are approximately 0.6218 and 0.8959, paired gain 0.2742, and seed-bootstrap interval [0.2555, 0.2901] across 8 seeds.
 
-The Iris result is a simple feature-ablation integration fixture. The app checks supplied manifests. A separate Python verifier in the source package replays16saved models and720predictions; the Jira app does not independently inspect those files.
+The Iris result is a simple feature-ablation integration fixture. The app checks supplied manifests. A separate Python verifier in the source package replays 16 saved models and 720 predictions; the Jira app does not independently inspect those files.
 
-In **Review policy**, increase `minAbsoluteGain` from0.01 to0.3 and apply it. The comparison should need more evidence and the fingerprint must change. Restore0.01 before saving the standard Iris packet.
+In **Review policy**, increase `minAbsoluteGain` from 0.01 to 0.3 and apply it. The comparison should need more evidence and the fingerprint must change. Restore 0.01 before saving the standard Iris packet.
 
 **Show packet JSON**, **Show review Markdown** and **Show input manifests** expose inspectable records. For custom data, paste a JSON array with at least two manifests into **Bring your experiment** and choose **Validate and import manifests**. Imports stay in the panel until you explicitly save a packet.
 
@@ -34,7 +34,9 @@ Use your site's issue key. Our developer-site TRR-1 packets are not shared acros
 
 ## Interpretation
 
-The 95% interval uses the2.5th and97.5th percentiles of5,000 deterministic bootstrap resamples of paired seed differences. It describes seed variability, not dataset sampling uncertainty. The improvement check compares the interval lower bound against the policy threshold. Matching training fields means declared steps, data version and precision agree; it does not establish equal compute. A policy pass is a review aid requiring human judgment.
+The 95% interval uses the 2.5th and 97.5th percentiles of 5,000 deterministic bootstrap resamples of paired seed differences. It describes seed variability, not dataset sampling uncertainty. The improvement check compares the interval lower bound against the policy threshold. Matching training fields means declared steps, data version and precision agree; it does not establish equal compute. A policy pass is a review aid requiring human judgment.
+
+For a structured evaluation, use the [reviewer exercise](REVIEWER_EXERCISE.md), which lists expected outputs and provides a blank observation form. No independent reviewer study has been completed or claimed.
 
 ## Reproduce from source
 

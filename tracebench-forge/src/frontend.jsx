@@ -125,7 +125,6 @@ export function App() {
       <Text>Turn an experiment claim into reviewable evidence. Compare conditions, inspect uncertainty, and preserve the exact result on this work item.</Text>
       {connecting && <Spinner label="Connecting to Jira" />}
       {error && <SectionMessage appearance="error" title="Action needs attention"><Text>{error}</Text></SectionMessage>}
-      {receipt && <SectionMessage appearance="success" title="Cloud receipt"><Text>{receipt}</Text></SectionMessage>}
 
       <Heading size="small">Try an evidence review</Heading>
       <ButtonGroup>
@@ -154,6 +153,9 @@ export function App() {
       <Label labelFor="fingerprint">Load a saved fingerprint</Label>
       <Textfield id="fingerprint" value={fingerprint} isDisabled={busy} onChange={event => setFingerprint(event.target.value)} placeholder="64-character SHA-256 fingerprint" />
       <Button isDisabled={!session || busy || !/^[a-f0-9]{64}$/.test(fingerprint.trim())} onClick={() => cloudOperation('read')}>Load and verify packet</Button>
+      {/* Keep the cloud receipt beside the controls that produced it. This
+          remains visible after saving or loading in a long evidence panel. */}
+      {receipt && <SectionMessage appearance="success" title="Cloud receipt"><Text>{receipt}</Text></SectionMessage>}
       {session && <Text>In Rovo, choose the TraceBench agent and ask: Explain evidence for {session.issue.key}, fingerprint {review.fingerprint}.</Text>}
 
       <Heading size="small">Bring your experiment</Heading>

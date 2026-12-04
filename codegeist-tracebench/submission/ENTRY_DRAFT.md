@@ -28,7 +28,9 @@ TraceBench runs as a native Forge UI Kit panel inside a Jira work item. A review
 
 The installed TraceBench Rovo agent retrieves a saved packet using the work item key and its full fingerprint. Its GET action exposes computed findings and explicit interpretation limits; it does not expose author notes or model display names. Real Rovo retrieval and explanation have been verified. The agent has no action for writing evidence, commenting, transitioning issues, or approving a release. Production distribution is enabled, and the official judge installation entry has been verified up to the administrator site selector. A second account/site has not yet completed installation. The English demonstration is public; the project is submitted to Codegeist 2026. No MCP bonus is claimed.
 
-Production version2.0.0 also passes live blocked-comparison, matched-comparison, policy-change, Iris, save, read/recompute and duplicate-preservation checks. Development version2.3.0 contains the same functional source. Rovo has been tested on this dedicated site; two identically named installed agents mean the latest video query alone does not independently identify its Forge environment.
+Production 2.1.0 and development 2.4.0 keep cloud receipts next to Save/Load, where reviewers can see the result without scrolling to the top. Live production checks confirm the duplicate-save and full-recomputation receipts in this position. The unchanged review engine already passed blocked-comparison, matched-comparison, policy-change and Iris checks.
+
+Production Rovo is now independently identified on this site: a new Iris packet with a 0.02 minimum gain was saved only in production. One identically named agent correctly reported unavailable evidence; the other retrieved the exact fingerprint, gain, interval and changed policy, while preserving the seed-only uncertainty and human-audit limitations. This is one-site production verification, not a separate-account installation test.
 
 ## How it is built
 
@@ -50,7 +52,7 @@ The target users are research engineers, ML leads, and technical reviewers who h
 
 ## Next validation
 
-Recruit three reviewers to compare a normal issue description against a TraceBench packet for blinded failure scenarios. Measure correct defect identification and time to a review decision; report every condition and failure. Obtain permission before using any private work-item content. This study is planned, not completed.
+The repository includes a self-contained reviewer exercise with expected outputs and a blank observation form. Next, recruit three consenting reviewers to compare a normal issue description against a TraceBench packet for blinded failure scenarios. Measure correct defect identification and time to a review decision; report every condition and failure. Obtain permission before using any private work-item content. This study is planned, not completed.
 
 ## Ready-to-use submission links
 
