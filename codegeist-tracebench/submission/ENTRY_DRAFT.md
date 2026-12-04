@@ -65,7 +65,7 @@ The repository includes a self-contained reviewer exercise with expected outputs
 
 ## Submission status and remaining validation
 
-- [Public English demonstration](https://www.youtube.com/watch?v=vWWvxmYoY-0) — signed-out playback verified, four minutes.
+- [Public English demonstration](https://www.youtube.com/watch?v=9o2qQbNKl8Y) — signed-out playback verified, 2:31.
 - [Devpost project](https://devpost.com/software/tracebench-4a9zle) — submitted to Codegeist 2026.
 - Personal eligibility declarations were confirmed by the entrant in the actual submission workflow.
 - Independent installation, permission denial and isolation checks with another user/site remain to be repeated live.

@@ -14,7 +14,7 @@ TraceBench is an Atlassian Forge app for research and machine-learning teams. A 
 
 Development 2.4.0 and production 2.1.0 are deployed. Save/Load receipts now appear beside their controls. Production Save/Load, duplicate preservation, and Rovo retrieval of a production-only fingerprint have been verified on the dedicated test site. Development acceptance also covers custom import and explanations of blocked and Iris packets. See [cloud verification](tracebench-forge/CLOUD_VALIDATION.md) and the [production Rovo check](codegeist-tracebench/submission/PRODUCTION_ROVO_VERIFICATION.md) for precise scope. Separate-user and separate-site checks remain pending.
 
-[**Install TraceBench for Jira**](INSTALLATION.md) · [**Watch the four-minute demo**](https://www.youtube.com/watch?v=vWWvxmYoY-0) · [**Devpost project**](https://devpost.com/software/tracebench-4a9zle).
+[**Install TraceBench for Jira**](INSTALLATION.md) · [**Watch the 2:31 demo**](https://www.youtube.com/watch?v=9o2qQbNKl8Y) · [**Devpost project**](https://devpost.com/software/tracebench-4a9zle).
 
 The official installation page and administrator site selector have been verified, and the public video plays in a signed-out browser. The project is submitted to Codegeist 2026. Separate judge-site installation remains to be independently tested. No award, customer adoption, time savings or revenue is claimed.
 
@@ -55,7 +55,7 @@ Matching metadata does not establish artifact authenticity, equal compute, causa
 
 - [Judge walkthrough](codegeist-tracebench/submission/JUDGE_GUIDE.md)
 - [Independent reviewer exercise and observation form](codegeist-tracebench/submission/REVIEWER_EXERCISE.md)
-- [Four-minute native demo script](codegeist-tracebench/submission/NATIVE_DEMO_SCRIPT.md)
+- [Original four-minute demo script](codegeist-tracebench/submission/NATIVE_DEMO_SCRIPT.md)
 - [Privacy notice](PRIVACY.md)
 - [Support for non-sensitive questions](https://github.com/ccfdfvapour/tracebench-codegeist2026/issues)
 - [Security reporting](SECURITY.md)
