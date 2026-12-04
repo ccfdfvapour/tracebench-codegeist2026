@@ -6,7 +6,7 @@ This is a test protocol, not completed user research. No completion rate, time s
 
 Can a reviewer detect an invalid comparison, inspect a valid result, and retrieve the exact evidence behind the decision without the developer's help?
 
-Use your own Jira test work item after [installation](../../../INSTALLATION.md). Do not use private or sensitive experiments for this exercise. The included records are sufficient.
+Use your own Jira test work item after [installation](../../INSTALLATION.md). Do not use private or sensitive experiments for this exercise. The included records are sufficient.
 
 | Task | Expected observable result | What to record |
 |---|---|---|
